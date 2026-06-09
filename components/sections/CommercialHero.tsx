@@ -53,6 +53,7 @@ export function CommercialHero() {
         className="absolute inset-0 z-[1] h-full w-full object-cover"
         poster={imagePaths.commercialHero}
       >
+        <source src={HERO_VIDEO.webm} type="video/webm" />
         <source src={HERO_VIDEO.mp4} type="video/mp4" />
       </video>
       <div className="absolute inset-0 z-[2] bg-gradient-to-t from-navy/85 via-navy/40 to-navy/20" />
