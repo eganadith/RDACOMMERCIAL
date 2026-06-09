@@ -3,9 +3,9 @@
 @tailwind utilities;
 
 :root {
-  --navy: #0d1b2a;
-  --gold: #f4a822;
-  --warm-white: #fafaf8;
+  --navy: #0b1120;
+  --gold: #ff6b00;
+  --warm-white: #f7f4ef;
   --charcoal: #1c1c1e;
   --background: var(--warm-white);
   --foreground: var(--charcoal);
@@ -18,7 +18,7 @@ html {
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: var(--font-lato), system-ui, sans-serif;
+  font-family: var(--font-inter), system-ui, sans-serif;
 }
 
 h1,
@@ -27,7 +27,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: var(--font-lato), system-ui, sans-serif;
+  font-family: var(--font-sora), system-ui, sans-serif;
 }
 
 @layer utilities {
@@ -37,5 +37,17 @@ h6 {
 
   .section-padding {
     @apply px-4 py-20 md:px-8 lg:px-16 lg:py-28;
+  }
+
+  .bg-grid-texture {
+    background-image:
+      linear-gradient(to right, rgba(255, 107, 0, 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 107, 0, 0.06) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .bg-dot-texture {
+    background-image: radial-gradient(rgba(255, 107, 0, 0.12) 1px, transparent 1px);
+    background-size: 24px 24px;
   }
 }

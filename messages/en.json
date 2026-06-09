@@ -1,75 +1,78 @@
 {
   "metadata": {
     "home": {
-      "title": "A&H Travel and Tourism LLC | Dubai's Trusted Travel & Visa Partner",
-      "description": "Air tickets, UAE visas, Umrah packages, desert safari, employment visas, Emirates ID, document typing and business setup, all from International City, Dubai.",
-      "keywords": "travel agency Dubai, employment visa Dubai, umrah packages UAE, tourist visa Dubai, desert safari Dubai, document typing International City Dubai"
+      "title": "RDA Commercial Broker LLC | UAE Travel & Tourism Market Entry",
+      "description": "Commercial brokerage for travel agencies, tour operators, and visa providers entering Dubai. Business matching, partnership setup, licensing, banking introductions, and deal structuring.",
+      "keywords": "UAE travel business setup, Dubai tourism license, travel agency partnership Dubai, visa business UAE, commercial broker Dubai, B2B travel UAE, market entry Dubai tourism"
     },
-    "tourism": {
-      "title": "Tourism Services | A&H Travel Dubai",
-      "description": "Air ticketing, hotel booking, Umrah, desert safari, holiday packages to Asia and Europe, cruises, and travel insurance from Dubai."
-    },
-    "admin": {
-      "title": "Admin & Visa Services | A&H Travel Dubai",
-      "description": "Employment visa, family visa, tourist visa, Schengen visa, Tas-Heel, Amer, Emirates ID, DED, business setup, PRO and document typing in Dubai."
+    "services": {
+      "title": "Commercial Brokerage Services | RDA Commercial Broker Dubai",
+      "description": "Eight commercial services for global travel businesses entering the UAE: matching, partnerships, market entry, setup, banking, deal structuring, visa collaboration, and PRO."
     },
     "about": {
-      "title": "About A&H Travel and Tourism LLC | Dubai",
-      "description": "Mission, vision and story of A&H Travel, your trusted travel and admin partner in International City, Dubai."
+      "title": "About RDA Commercial Broker LLC | Dubai",
+      "description": "We connect global travel ambition with UAE execution. Commercial brokerage for businesses entering the Dubai travel, tourism, and visa market."
     },
     "contact": {
-      "title": "Contact A&H Travel | International City, Dubai",
-      "description": "Visit, call or WhatsApp A&H Travel in International City. Open 7 days a week for travel and visa enquiries."
+      "title": "Book a Discovery Call | RDA Commercial Broker",
+      "description": "Tell us about your business and what you are building in the UAE. We respond within one business day."
+    },
+    "privacy": {
+      "title": "Privacy Policy | RDA Commercial Broker LLC",
+      "description": "How RDA Commercial Broker LLC collects, uses, and protects your information."
     }
   },
   "nav": {
     "home": "Home",
-    "tourism": "Tourism Services",
-    "admin": "Admin Services",
+    "services": "Services",
     "about": "About Us",
     "contact": "Contact",
-    "whatsapp": "WhatsApp Us"
+    "whatsapp": "WhatsApp Us",
+    "bookDiscoveryCall": "Book a Discovery Call"
   },
   "servicesCarousel": {
-    "subtitle": "Tap any service to see full details, pricing, and how to book.",
-    "tourismEyebrow": "Tourism Service",
-    "adminEyebrow": "Admin Service",
+    "subtitle": "Tap any service to see full details and how to enquire.",
+    "commercialEyebrow": "Commercial Service",
     "learnMore": "Learn more",
     "scrollPrev": "Previous services",
     "scrollNext": "Next services",
-    "backToTourism": "All Tourism Services",
-    "backToAdmin": "All Admin Services"
+    "backToServices": "All Commercial Services"
   },
   "navMenu": {
-    "exploreTourism": "Explore Tourism",
-    "allTourism": "All Tourism Services",
-    "destinations": "Holiday Destinations",
-    "exploreAllTourism": "Explore All Tourism Services",
-    "exploreAdmin": "Explore Admin Services",
-    "allAdmin": "All Admin Services",
-    "exploreAllAdmin": "Explore All Admin Services",
+    "exploreServices": "Explore Services",
+    "allServices": "All Services",
+    "exploreAllServices": "Explore All Services",
     "whatsapp": "WhatsApp Enquiry",
     "contact": "Contact Us"
   },
   "footer": {
-    "tagline": "Refined Travel. Exceptional Experiences.",
-    "taglineSecondary": "Dubai's Most Trusted Travel & Admin Partner",
-    "arabicName": "ايه اند اتش للسياحة ش.ذ.م.م",
+    "tagline": "We Move Opportunities.",
+    "taglineSecondary": "UAE Travel & Tourism Market Entry",
+    "arabicName": "آر دي ايه للوساطة التجارية ش.ذ.م.م",
+    "licensingNote": "Licensed Commercial Broker LLC · Dubai, UAE",
+    "privacyLink": "Privacy Policy",
     "quickLinks": "Quick Links",
     "services": "Services",
     "contact": "Contact",
-    "copyright": "© {year} A&H Travel and Tourism LLC. All rights reserved.",
+    "copyright": "© {year} RDA Commercial Broker LLC. All rights reserved.",
     "credits": "Designed and developed by",
-    "tourismLink": "Tourism Services",
-    "adminLink": "Admin & Visa",
+    "servicesLink": "Commercial Services",
     "aboutLink": "About Us",
-    "contactLink": "Contact"
+    "contactLink": "Contact",
+    "serviceList": {
+      "matching": "Business Matching",
+      "partnerships": "Partnership Setup",
+      "marketEntry": "Market Entry Strategy",
+      "setup": "Business Setup Support"
+    }
   },
   "common": {
-    "tagline": "Refined Travel. Exceptional Experiences.",
-    "taglineSecondary": "Dubai's Most Trusted Travel & Admin Partner",
+    "tagline": "We Move Opportunities.",
+    "taglineSecondary": "UAE Travel & Tourism Market Entry",
     "enquireNow": "Enquire Now",
     "exploreServices": "Explore Our Services",
+    "bookDiscoveryCall": "Book a Discovery Call",
+    "startDiscoveryCall": "Start with a Discovery Call",
     "whatsappUs": "WhatsApp Us Now",
     "whatsappChat": "Chat With Us on WhatsApp",
     "getStartedToday": "Get Started Today",
@@ -77,657 +80,335 @@
     "learnMore": "Learn More",
     "readMore": "Read More",
     "whatsIncluded": "What's included:",
+    "idealFor": "Ideal for:",
     "submit": "Send My Enquiry",
     "sending": "Sending...",
     "success": "Thank you! We will contact you shortly.",
     "error": "Something went wrong. Please try again or WhatsApp us.",
     "phone": "+971 52 961 5154",
-    "email": "contact@ahtraveltourism.com",
+    "email": "contact@rdacommercial.com",
     "address": "England Cluster, International City, Dubai, UAE",
     "openWhatsApp": "Open WhatsApp Now",
     "preferChat": "Prefer to chat directly?",
-    "replyTime": "We typically reply within 30 minutes during business hours."
+    "replyTime": "We typically reply within one business day."
   },
   "home": {
     "hero": {
-      "headline1": "Your World Awaits.",
-      "headline2": "We Handle Everything Else.",
-      "subheadline": "From dream holidays to Dubai visas, air tickets to business setup, A&H Travel and Tourism makes every step seamless, from our office in the heart of International City.",
+      "eyebrow": "Commercial Brokerage & Market Entry",
+      "headline1": "We Don't Just Move People.",
+      "headline2": "We Move Opportunities.",
+      "subheadline": "Strategic business connections for international travel agencies, tour operators, and visa providers entering the UAE market.",
       "exploreServices": "Explore Our Services",
-      "whatsappUs": "WhatsApp Us Now",
+      "bookDiscoveryCall": "Book a Discovery Call",
       "enableSound": "Enable sound",
       "muteSound": "Mute sound"
     },
-    "trustBar": {
-      "clients": "Happy Clients",
-      "destinations": "Destinations Covered",
-      "adminServices": "Admin Services",
-      "availability": "Available 7 Days a Week"
+    "whatWeDo": {
+      "body": "We act as a commercial bridge between global travel businesses and the UAE market. Whether you're an agency in Istanbul, a tour operator in Mumbai, or a visa services provider in Nairobi, we identify the right local partners, make verified introductions, and support you through the entire process. Our role is to open doors others don't know exist.",
+      "chips": {
+        "broker": "Licensed UAE Broker",
+        "sector": "Tourism & Visa Sector",
+        "b2b": "B2B Introductions Only"
+      }
     },
     "servicesOverview": {
-      "tourism": {
-        "headline": "Go Anywhere. Worry About Nothing.",
-        "body": "Whether it's a family holiday to Thailand, an Umrah journey to Mecca, or a desert safari right here in Dubai, we plan it, book it, and make it unforgettable.",
-        "cta": "See All Tourism Services"
-      },
-      "admin": {
-        "headline": "UAE Paperwork. Done Right.",
-        "body": "Employment visas, Emirates ID, document typing, Amer services, business setup, we cut through the complexity so you don't have to.",
-        "cta": "See All Admin Services"
-      }
+      "title": "What We Do",
+      "subtitle": "Eight focused service lines built for travel agencies, tour operators, visa providers, and entrepreneurs entering Dubai."
     },
-    "pillars": {
-      "title": "Trusted by Hundreds Across Dubai",
-      "reliable": {
-        "title": "Reliable",
-        "desc": "We show up, every time. No shortcuts, no delays. Your documentation and travel plans are handled with full accountability."
-      },
-      "fast": {
-        "title": "Fast",
-        "desc": "We know your time is valuable. Most services are processed faster than the standard timeline, because waiting shouldn't be part of the plan."
-      },
-      "affordable": {
-        "title": "Affordable",
-        "desc": "Premium service doesn't mean premium prices. We work with every budget, from economy flights to luxury hotel suites."
-      },
-      "professional": {
-        "title": "Professional",
-        "desc": "Licensed, experienced, and fluent in the UAE system. Our team navigates government processes so you never have to guess."
-      }
-    },
-    "featured": {
-      "title": "Featured Services",
-      "subtitle": "Everything you need for travel and life in the UAE",
-      "airTicketing": {
-        "name": "Air Tickets",
-        "desc": "Fly anywhere in the world. We search every airline, every route, and get you the best available fare, fast."
-      },
-      "employmentVisa": {
-        "name": "Employment Visa",
-        "desc": "2-year UAE employment visas for all nationalities. We handle the full process end to end."
-      },
-      "umrah": {
-        "name": "Umrah Packages",
-        "desc": "Sacred journeys made simple. Air and bus packages available with guided support throughout."
-      },
-      "desertSafari": {
-        "name": "Desert Safari",
-        "desc": "Dune bashing, camel rides, and a BBQ dinner under the stars. The real Dubai experience, arranged for you."
-      },
-      "hotelBooking": {
-        "name": "Hotel Booking",
-        "desc": "From budget stays to 5-star luxury, we book the right room at the right price for every trip."
-      },
-      "documentTyping": {
-        "name": "Document Typing",
-        "desc": "All government forms, typed and submitted correctly. No errors, no rejections."
-      }
-    },
-    "logoStrap": {
-      "title": "Trusted Partners",
-      "ariaLabel": "Partner and airline logos"
-    },
-    "testimonials": {
-      "title": "What Our Clients Say",
-      "items": [
-        {
-          "quote": "I came to A&H after struggling with my employment visa paperwork for weeks. They sorted everything within days. Professional, honest, and genuinely helpful. Highly recommend.",
-          "attribution": "Tariq M., Pakistan"
+    "audience": {
+      "title": "Who This Is For",
+      "intro": "Serious operators from Asia, Europe, the Middle East, and Africa who are ready to build in Dubai the right way.",
+      "cards": {
+        "agencies": {
+          "title": "International Travel Agencies",
+          "desc": "Planning to enter Dubai or build UAE partnerships without setting up a full office immediately."
         },
-        {
-          "quote": "They booked my ticket home to Manila and helped with my tourist visa renewal. Very affordable, and they explained everything clearly. I trust no one else in Dubai now.",
-          "attribution": "Maria L., Philippines"
+        "visa": {
+          "title": "Visa Service Providers",
+          "desc": "Looking for licensed UAE partners for bulk processing, white-label models, or B2B visa collaborations."
         },
-        {
-          "quote": "Alhamdulillah, our Umrah trip was perfect. A&H handled flights, accommodation in Makkah, and all the arrangements. We just had to show up. Truly a blessing of a service.",
-          "attribution": "Karim H., Bangladesh"
+        "operators": {
+          "title": "Tour Operators",
+          "desc": "Seeking reliable local suppliers, ground handlers, and package collaboration agreements."
         },
-        {
-          "quote": "Needed help with my trade license and business setup. The team at A&H knew every step of the DED process. Saved me weeks of confusion.",
-          "attribution": "Priya R., India"
+        "investors": {
+          "title": "Tourism Investors",
+          "desc": "Exploring acquisition, partnership, or expansion opportunities within the UAE travel sector."
+        },
+        "entrants": {
+          "title": "Entrepreneurs Entering Dubai",
+          "desc": "First-time UAE entrants who need end-to-end guidance from license to launch."
         }
-      ]
+      }
+    },
+    "process": {
+      "title": "How We Work",
+      "subtitle": "A deliberate process built around your business, not a template.",
+      "steps": {
+        "understand": {
+          "title": "Understand",
+          "desc": "We start by learning exactly what you're trying to build: your business model, your timeline, your existing relationships, and where the gaps are. No assumptions, no templates."
+        },
+        "identify": {
+          "title": "Identify",
+          "desc": "We map the right partners, structures, or entry routes based on your specific situation. Every recommendation is deliberate and relevant to the UAE travel and tourism landscape."
+        },
+        "introduce": {
+          "title": "Introduce",
+          "desc": "We make verified, direct introductions to partners, suppliers, banks, or government liaisons, backed by existing relationships and sector knowledge. Not cold referrals. Real connections."
+        },
+        "support": {
+          "title": "Support",
+          "desc": "If you want us involved through the execution phase, we stay on. If you prefer to take it from there, we step back. The level of involvement is entirely your call."
+        }
+      }
+    },
+    "legal": {
+      "title": "Transparency You Can Trust",
+      "body": "We operate as a licensed Commercial Broker LLC. Our primary role is to facilitate introductions and support negotiations between parties. All final agreements, contracts, and commercial decisions remain between the principals involved. We do not provide legal or regulated financial advice."
     },
     "cta": {
-      "title": "Ready to Go Somewhere?",
-      "subtitle": "Or just need your UAE paperwork handled? Either way, we're one message away.",
-      "button": "WhatsApp Us Right Now"
+      "title": "Enter the UAE Market with the Right People in Your Corner.",
+      "subtitle": "You don't need a local office on day one. You need the right introduction, the right structure, and someone who understands how business actually moves in Dubai. That's what we do.",
+      "button": "Start with a Discovery Call"
     }
   },
-  "tourism": {
+  "commercial": {
     "hero": {
-      "title": "The World Is Closer Than You Think.",
-      "subtitle": "Air tickets, visa assistance, hotel bookings, tour packages, desert safaris, cruises, and Umrah journeys, all arranged from one place in Dubai."
+      "title": "Commercial Brokerage & Market Entry Services",
+      "subtitle": "From first introduction to full market entry, we connect global travel businesses with the people, licenses, and partnerships that make Dubai work."
     },
-    "servicesTitle": "Our Tourism Services",
-    "destinationsTitle": "Popular Holiday Destinations",
+    "servicesTitle": "Our Commercial Services",
     "services": {
-      "airTicketing": {
-        "title": "Air Ticketing, Domestic & International",
-        "shortCopy": "Every airline. Every destination. Best available fare, confirmed fast.",
-        "description": "Whether you're flying home to see family, heading out on a business trip, or jetting off on a long-awaited holiday, we search across all major airlines to find you the right ticket at the right price. No hidden fees, no confusion. Just your seat, confirmed.",
+      "businessMatching": {
+        "title": "Business Matching (Travel & Tourism)",
+        "cardHeadline": "Your Network, Extended.",
+        "cardCopy": "International travel agencies spend months trying to find the right UAE partner. We already know them. We connect you directly with ground handlers, hotel suppliers, desert safari operators, and local distributors who are actively looking for international collaborators. This isn't a directory. It's a curated introduction from someone who knows both sides of the table.",
+        "cardTag": "Ideal for agencies entering Dubai for the first time.",
+        "shortCopy": "Your Network, Extended.",
+        "description": "International travel agencies spend months trying to find the right UAE partner. We already know them. We connect you directly with ground handlers, hotel suppliers, desert safari operators, and local distributors who are actively looking for international collaborators. Every introduction is deliberate, pre-qualified, and built around commercial fit.",
+        "idealFor": "Agencies entering Dubai for the first time.",
         "includes": [
-          "All international airlines, Emirates, Etihad, flydubai, Air Arabia, Qatar Airways, Turkish Airlines, and more",
-          "Domestic routes across South Asia, Southeast Asia, and the Gulf",
-          "Group bookings for families, teams, and corporate travel",
-          "Urgent same-day ticketing available",
-          "Full e-ticket sent via WhatsApp instantly"
+          "Direct introductions to licensed UAE travel partners",
+          "Hotel, transport, and desert safari supplier connections",
+          "Foreign visa agent to UAE entity matching",
+          "B2B meetings with active tourism sector operators",
+          "Partner pre-qualification by license, capacity, and fit"
         ],
-        "price": "Competitive fares on all routes",
-        "cta": "Book My Ticket",
-        "whatsappMessage": "Hi, I need help booking an air ticket."
+        "price": "Introduction packages on consultation",
+        "cta": "Request a Partner Match",
+        "whatsappMessage": "Hi, I am looking for UAE business matching in the travel and tourism sector."
       },
-      "visitWorkVisa": {
-        "title": "UAE Visit Visa & Work Visa",
-        "shortCopy": "Bringing family to Dubai? Hiring staff? We handle the full visa process, correctly and on time.",
-        "description": "Getting a UAE visa right the first time matters. Whether you're inviting a family member on a visit, applying for a work permit, or sponsoring someone to join your household, our team knows the exact documentation required and the fastest processing path.",
+      "partnershipSetup": {
+        "title": "Travel Industry Partnership Setup",
+        "cardHeadline": "Build Local Presence Without a Local Office.",
+        "cardCopy": "From UAE ground handling agreements to tour package collaborations and affiliate deals with UAE-based agencies, we structure the partnership before you ever board a flight. We handle the B2B contract framework so that when you arrive, you're arriving with something already in place, not starting from scratch.",
+        "cardTag": "Ground handling · Tour collaboration · Affiliate setup",
+        "shortCopy": "Build Local Presence Without a Local Office.",
+        "description": "From UAE ground handling agreements to tour package collaborations and affiliate deals with UAE-based agencies, we structure the partnership before you board a flight. We handle the B2B contract framework so you arrive with something already in place.",
+        "idealFor": "Operators who want UAE reach without full local overhead.",
         "includes": [
-          "30-day and 60-day UAE tourist/visit visas",
-          "Single and multiple entry options",
-          "Work permit applications",
-          "Visa status tracking",
-          "Rejection follow-up and resubmission support",
-          "Urgent processing available"
+          "UAE ground handling partnership introductions",
+          "Tour package collaboration agreement support",
+          "Affiliate partnership setup with licensed agencies",
+          "B2B contract structuring guidance",
+          "Partner vetting and commercial fit assessment"
         ],
-        "price": "Assistance from AED 350",
-        "cta": "Apply for My Visa",
-        "whatsappMessage": "Hi, I need help with a UAE visit or work visa."
+        "price": "Structured per partnership scope",
+        "cta": "Discuss Partnership Options",
+        "whatsappMessage": "Hi, I want to set up a travel industry partnership in the UAE."
       },
-      "hotelBooking": {
-        "title": "Hotel Booking, Budget to 5-Star Luxury",
-        "shortCopy": "The right room changes everything. We book hotels worldwide, at every budget, for every trip.",
-        "description": "A good hotel is more than a place to sleep, it's where your trip really begins. We work with hundreds of hotels across the UAE and globally to find you the best-value option that matches your style, budget, and itinerary.",
+      "marketEntryStrategy": {
+        "title": "UAE Market Entry Strategy",
+        "cardHeadline": "A Clear Path Into One of the World's Most Active Tourism Markets.",
+        "cardCopy": "Dubai is not just a destination. It's a business opportunity that rewards those who enter correctly. We guide you through every decision point: Free Zone versus Mainland, the right tourism license category, which business activity fits your model, and a step-by-step entry roadmap built around your timeline and budget. No guesswork, no expensive surprises.",
+        "cardTag": "Free Zone · Mainland · Tourism License Guidance",
+        "shortCopy": "A Clear Path Into One of the World's Most Active Tourism Markets.",
+        "description": "Dubai rewards those who enter correctly. We guide you through Free Zone versus Mainland, tourism license categories, business activity selection, and a step-by-step entry roadmap built around your timeline and budget.",
+        "idealFor": "Travel businesses planning their first UAE license or expansion.",
         "includes": [
-          "UAE hotels (Dubai, Abu Dhabi, Sharjah, Ras Al Khaimah)",
-          "International hotels across Asia, Europe, Africa, and beyond",
-          "Group hotel bookings for families and corporate delegations",
-          "Honeymoon and anniversary packages",
-          "Instant confirmation sent via WhatsApp"
+          "Free Zone vs Mainland guidance for tourism licenses",
+          "Travel agency license consultation",
+          "Business activity selection: Tour Operator, Travel Agent, Visa Services",
+          "Step-by-step UAE market entry roadmap",
+          "Regulatory overview tailored to your business model"
         ],
-        "price": "Rooms from AED 150/night",
-        "cta": "Book My Hotel",
-        "whatsappMessage": "Hi, I need help booking a hotel."
-      },
-      "holidayPackages": {
-        "title": "Holiday Packages, Curated for Every Traveller",
-        "shortCopy": "Handcrafted holidays to the world's most exciting destinations. All-inclusive, stress-free, unforgettable.",
-        "description": "A proper holiday shouldn't require weeks of planning. We put together complete travel packages, flights, hotels, transfers, and selected tours, for the most popular destinations from Dubai.",
-        "includes": [
-          "Return flights from Dubai",
-          "Hotel accommodation",
-          "Airport transfers",
-          "Curated tours and experiences",
-          "Customisable add-ons"
-        ],
-        "price": "Packages from AED 999 per person",
-        "cta": "Enquire About Packages",
-        "whatsappMessage": "Hi, I'm interested in a holiday package.",
-        "destinations": {
-          "thailand": {
-            "title": "Thailand",
-            "copy": "Bangkok's chaos, Chiang Mai's temples, Phuket's beaches, Thailand offers something for every kind of traveller. Our Thailand packages start from Dubai with return flights, central hotel accommodation, and airport transfers included.",
-            "highlights": "Grand Palace Bangkok | Phi Phi Islands | Floating Markets | Muay Thai Experience",
-            "from": "From AED 1,499 per person | 5 nights / 6 days",
-            "cta": "Book Thailand Package",
-            "whatsappMessage": "Hi, I'm interested in a Thailand holiday package."
-          },
-          "malaysia": {
-            "title": "Malaysia",
-            "copy": "Kuala Lumpur's skyline, Langkawi's white sand beaches, Penang's legendary street food, Malaysia is one of Southeast Asia's most rewarding escapes.",
-            "highlights": "Petronas Twin Towers | Batu Caves | Langkawi Island | Penang Heritage Trail",
-            "from": "From AED 1,299 per person | 5 nights / 6 days",
-            "cta": "Book Malaysia Package",
-            "whatsappMessage": "Hi, I'm interested in a Malaysia holiday package."
-          },
-          "singapore": {
-            "title": "Singapore",
-            "copy": "A city that blends futuristic architecture, lush gardens, and some of the finest food in Asia. Perfect for families, couples, and solo travellers alike.",
-            "highlights": "Marina Bay Sands | Gardens by the Bay | Universal Studios | Hawker Centre Experience",
-            "from": "From AED 1,799 per person | 4 nights / 5 days",
-            "cta": "Book Singapore Package",
-            "whatsappMessage": "Hi, I'm interested in a Singapore holiday package."
-          },
-          "azerbaijan": {
-            "title": "Azerbaijan (Baku)",
-            "copy": "Where ancient fire temples meet ultramodern architecture, Baku is unlike anywhere else on earth. Walk the medieval Old City in the morning and stand before the Flame Towers at night.",
-            "highlights": "Flame Towers | Walled Old City (UNESCO) | Gobustan Rock Art | Mud Volcanoes | Fire Temple of Ateshgah",
-            "from": "From AED 999 per person | 4 nights / 5 days",
-            "cta": "Book Azerbaijan Package",
-            "whatsappMessage": "Hi, I'm interested in an Azerbaijan holiday package."
-          },
-          "vietnam": {
-            "title": "Vietnam",
-            "copy": "From the lantern-lit streets of Hoi An to the electric energy of Ho Chi Minh City and the magical waters of Ha Long Bay, Vietnam rewards every type of traveller.",
-            "highlights": "Ha Long Bay Cruise | Hoi An Ancient Town | Hue Imperial City | Mekong Delta",
-            "from": "From AED 1,399 per person | 6 nights / 7 days",
-            "cta": "Book Vietnam Package",
-            "whatsappMessage": "Hi, I'm interested in a Vietnam holiday package."
-          },
-          "myanmar": {
-            "title": "Myanmar",
-            "copy": "A destination still untouched by mass tourism, Myanmar offers Buddhist pagodas at sunrise, ancient kingdoms, and the serene beauty of Inle Lake.",
-            "highlights": "Shwedagon Pagoda | Bagan Temple Sunrise | Inle Lake Boat Tour | Mandalay Hill",
-            "from": "From AED 1,599 per person | 6 nights / 7 days",
-            "cta": "Book Myanmar Package",
-            "whatsappMessage": "Hi, I'm interested in a Myanmar holiday package."
-          },
-          "europe": {
-            "title": "Europe Tour Packages",
-            "copy": "Paris, Rome, Istanbul, Barcelona, Amsterdam, Europe is the bucket list that never gets old. We arrange Schengen tourist visa applications alongside your full package.",
-            "highlights": "Eiffel Tower Paris | Colosseum Rome | Istanbul Bosphorus | Sagrada Família Barcelona",
-            "from": "From AED 3,499 per person | 7 nights / 8 days (Schengen visa assistance included)",
-            "cta": "Enquire About Europe Packages",
-            "whatsappMessage": "Hi, I'm interested in a Europe tour package."
-          }
-        }
-      },
-      "cruiseTours": {
-        "title": "Cruise Tours, Sail the World in Style",
-        "shortCopy": "Luxury on the open water. We arrange cruise packages from Dubai and international ports worldwide.",
-        "description": "A cruise is unlike any other holiday, waking up in a new city every day, with your hotel floating beneath your feet. We book cruise packages across the Arabian Gulf, Mediterranean, Southeast Asia, and beyond.",
-        "includes": [
-          "Dubai to Oman & Muscat (3–5 nights)",
-          "Mediterranean Cruise: Rome, Barcelona, Dubrovnik, Santorini (7–14 nights)",
-          "Southeast Asia Cruise: Singapore, Penang, Langkawi, Phuket (7–10 nights)",
-          "Cruise ticket booking (all major cruise lines)",
-          "Pre/post cruise hotel accommodation and transfers"
-        ],
-        "price": "Gulf cruises from AED 599 per person",
-        "cta": "Enquire About Cruise Packages",
-        "whatsappMessage": "Hi, I'm interested in a cruise package."
-      },
-      "umrahPackages": {
-        "title": "Umrah Packages, By Air & By Bus",
-        "shortCopy": "A sacred journey handled with the care it deserves. Air and bus packages available for all budgets.",
-        "description": "Performing Umrah is one of the most significant journeys a Muslim can make. At A&H, we treat every Umrah booking with the reverence it deserves, ensuring your travel, accommodation, and logistics are arranged so you can focus entirely on your worship.",
-        "includes": [
-          "Return flights Dubai ↔ Jeddah or Medina",
-          "3-star, 4-star, or 5-star hotel near Haram",
-          "Airport and Haram transfers",
-          "Ziyarat in Makkah and Madinah",
-          "Group or private options",
-          "Bus packages with comfortable coach travel"
-        ],
-        "price": "From AED 1,200 per person (bus) | From AED 2,500 per person (air, 3-star)",
-        "cta": "Book My Umrah Journey",
-        "whatsappMessage": "Hi, I'm interested in an Umrah package."
-      },
-      "desertSafari": {
-        "title": "Desert Safari Dubai, The Real Arabian Experience",
-        "shortCopy": "Dune bashing, camel riding, henna, BBQ, and a sky full of stars. The Dubai experience you'll never forget.",
-        "description": "No visit to Dubai is complete without heading into the desert. Our Desert Safari packages take you into the vast, golden dunes with thrilling dune bashing in 4x4 Land Cruisers, camel rides, sandboarding, henna, and a spectacular BBQ dinner under an open sky.",
-        "includes": [
-          "Hotel pickup and drop-off in Dubai",
-          "4x4 dune bashing with professional driver",
-          "Camel riding and sandboarding",
-          "Traditional Arabic costume photoshoot and henna",
-          "Live belly dancing and Tanoura show",
-          "BBQ dinner buffet (vegetarian options available)"
-        ],
-        "price": "Evening Safari from AED 150 per person | Morning Safari from AED 120 per person",
-        "cta": "Book My Desert Safari",
-        "whatsappMessage": "Hi, I want to book a desert safari in Dubai."
-      },
-      "horseRiding": {
-        "title": "Horse Riding Dubai",
-        "shortCopy": "Ride through desert trails or beach shorelines. A unique Dubai experience for all skill levels.",
-        "description": "Dubai's equestrian culture runs deep, and riding through the desert or along the coastline is one of the city's most memorable experiences. We arrange sessions at licensed Dubai stables, suitable for first-timers and experienced riders alike.",
-        "includes": [
-          "Transfer to and from your Dubai hotel",
-          "30, 60, or 90-minute riding sessions",
-          "Qualified riding instructor",
-          "Helmet and safety equipment provided",
-          "Desert trail or beach ride options"
-        ],
-        "price": "From AED 200 per person (30 min session)",
-        "cta": "Book Horse Riding",
-        "whatsappMessage": "Hi, I'd like to book a horse riding experience in Dubai."
-      },
-      "travelInsurance": {
-        "title": "Travel Insurance",
-        "shortCopy": "Travel confidently. We arrange comprehensive travel insurance for every trip.",
-        "description": "We arrange travel insurance for all A&H tour packages and as a standalone service. Coverage includes medical emergencies, trip cancellations, lost baggage, and flight delays.",
-        "includes": [
-          "Emergency medical treatment abroad",
-          "Medical evacuation",
-          "Trip cancellation and curtailment",
-          "Lost or delayed baggage compensation",
-          "24/7 emergency assistance hotline"
-        ],
-        "price": "From AED 45",
-        "cta": "Add Travel Insurance",
-        "whatsappMessage": "Hi, I need travel insurance for my trip."
-      },
-      "airportPickup": {
-        "title": "Airport Transfers Dubai",
-        "shortCopy": "Land in Dubai and be met with your name on a board. Clean cars, punctual drivers, fixed prices.",
-        "description": "Our airport transfer service ensures you're picked up on time, welcomed professionally, and taken directly to your destination across Dubai.",
-        "includes": [
-          "Meet and greet inside the airport",
-          "Name board pickup",
-          "Clean, air-conditioned private vehicles",
-          "Saloon, SUV, and van options (1 to 14 passengers)",
-          "Flight monitoring in real time"
-        ],
-        "price": "From AED 60 (saloon car, one way)",
-        "cta": "Book Airport Transfer",
-        "whatsappMessage": "Hi, I need an airport transfer in Dubai."
-      }
-    }
-  },
-  "admin": {
-    "hero": {
-      "title": "UAE Bureaucracy. Handled.",
-      "subtitle": "From employment visas to trade licenses, Emirates ID to document typing, our PRO team takes care of every administrative requirement so you can focus on living and working in Dubai."
-    },
-    "servicesTitle": "Admin & Visa Services",
-    "services": {
-      "employmentVisa": {
-        "title": "Employment Visa UAE, 2 Years",
-        "shortCopy": "Work legally in Dubai. We process 2-year employment visas for all nationalities, end to end.",
-        "description": "Getting your employment visa right is the foundation of your life in the UAE. Our team handles every step, from entry permit to medical to Emirates ID, with speed, accuracy, and full transparency on costs.",
-        "includes": [
-          "Work permit application (Ministry of Human Resources)",
-          "Entry permit stamping and status change",
-          "Medical fitness test coordination",
-          "Emirates ID biometrics",
-          "Labour contract attestation and visa stamping"
-        ],
-        "price": "Processing from 2–3 weeks | Express available",
-        "cta": "Start My Employment Visa",
-        "whatsappMessage": "Hi, I need help with a 2-year employment visa in UAE."
-      },
-      "familyVisa": {
-        "title": "Family Residence Visa, UAE",
-        "shortCopy": "Bring your family to Dubai. We process 2-year family residence visas for spouse, children, and parents.",
-        "description": "Your family belongs with you. We manage the full sponsorship application, ensuring the correct salary threshold, documentation, and medical procedures are all handled correctly.",
-        "includes": [
-          "Spouse and children sponsorship",
-          "Entry permit application",
-          "Medical fitness coordination",
-          "Emirates ID for sponsored family member",
-          "Visa stamping and renewal"
-        ],
-        "price": "From AED 2,800",
-        "cta": "Sponsor My Family",
-        "whatsappMessage": "Hi, I want to bring my family to Dubai on a family visa."
-      },
-      "touristVisa": {
-        "title": "UAE Tourist Visa, 30 & 60 Days",
-        "shortCopy": "Visit Dubai with a clean, correctly processed tourist visa. Single and multiple entry available.",
-        "description": "We process UAE tourist visas for all nationalities, with both 30-day and 60-day options. All documents are submitted correctly the first time, avoiding costly delays of a rejection.",
-        "includes": [
-          "30-day and 60-day single entry tourist visa",
-          "Multiple entry tourist visa",
-          "Visa on arrival assistance",
-          "Overstay fine clearance"
-        ],
-        "price": "From AED 350 | Processing 3–5 working days",
-        "cta": "Apply for Tourist Visa",
-        "whatsappMessage": "Hi, I need a UAE tourist visa."
-      },
-      "schengenVisa": {
-        "title": "Schengen Visa & Europe Tourist Visa",
-        "shortCopy": "Dreaming of Europe? We handle your Schengen visa application with full document preparation support.",
-        "description": "The Schengen visa unlocks 27 European countries with a single application. With our support, you'll submit a complete, well-prepared application that gives you the strongest possible chance of approval.",
-        "includes": [
-          "Document checklist tailored to your nationality",
-          "Cover letter drafting",
-          "Travel itinerary and hotel booking confirmation",
-          "VFS appointment booking",
-          "Application review before submission"
-        ],
-        "price": "Assistance from AED 500",
-        "cta": "Apply for Schengen Visa",
-        "whatsappMessage": "Hi, I need help with a Schengen visa application."
-      },
-      "tasheel": {
-        "title": "Tas-Heel Services",
-        "shortCopy": "Ministry of Human Resources services, processed correctly and on time.",
-        "description": "Tas-Heel is the UAE MOHRE service centre, the official channel for employment-related government services. Our team handles all Tas-Heel requirements for employers and employees.",
-        "includes": [
-          "Labour contract registration and amendment",
-          "Work permit issuance and renewal",
-          "Labour card services",
-          "Salary certificate attestation",
-          "MOHRE fine clearance"
-        ],
-        "price": "Service fees from AED 50",
-        "cta": "Book Tas-Heel Service",
-        "whatsappMessage": "Hi, I need help with Tas-Heel services."
-      },
-      "amer": {
-        "title": "Amer Services, ICA & GDRFA",
-        "shortCopy": "Immigration authority services handled smoothly. Status changes, entry bans, and more.",
-        "description": "Amer Centres are the official service channel for ICA and GDRFA. We process all Amer-related requirements for individuals, families, and businesses.",
-        "includes": [
-          "Visa status change",
-          "Entry permit applications",
-          "Entry ban checking and lifting",
-          "Overstay fine payment and clearance",
-          "Visa cancellation and GCC resident visa processing"
-        ],
-        "price": "Service fees from AED 75",
-        "cta": "Book Amer Service",
-        "whatsappMessage": "Hi, I need help with Amer services."
-      },
-      "emiratesId": {
-        "title": "Emirates ID & Medical Fitness",
-        "shortCopy": "Emirates ID registration, renewals, and medical fitness tests, coordinated and completed.",
-        "description": "Every UAE resident must hold a valid Emirates ID. We handle the entire process, including booking your medical fitness test and submitting your application through the correct channels.",
-        "includes": [
-          "New Emirates ID application and renewal",
-          "Medical fitness test booking (DHA approved centres)",
-          "Medical report submission to immigration",
-          "Emirates ID status tracking and collection"
-        ],
-        "price": "From AED 370",
-        "cta": "Get My Emirates ID",
-        "whatsappMessage": "Hi, I need help with Emirates ID or medical fitness."
-      },
-      "ded": {
-        "title": "DED & Economic Services",
-        "shortCopy": "Trade license applications, renewals, and economic department services, handled by our PRO team.",
-        "description": "The Dubai Department of Economy and Tourism governs all business licensing activity in Dubai. Our PRO team ensures your business remains compliant.",
-        "includes": [
-          "New trade license application",
-          "Trade license renewal and amendments",
-          "Initial approval and external approvals",
-          "E-channel subscription"
-        ],
-        "price": "Fees vary by service",
-        "cta": "Handle My DED Services",
-        "whatsappMessage": "Hi, I need help with DED or trade license services."
+        "price": "Strategy sessions from consultation",
+        "cta": "Book a Market Entry Review",
+        "whatsappMessage": "Hi, I need UAE market entry strategy advice for my travel business."
       },
       "businessSetup": {
-        "title": "Business Setup in Dubai",
-        "shortCopy": "Launch your business in Dubai, mainland or free zone. We guide you from registration to operation.",
-        "description": "We help entrepreneurs, freelancers, and companies establish their presence in Dubai with the right license type, structure, and approvals from day one.",
+        "title": "Business Setup Support",
+        "cardHeadline": "Company Formation, Done Right the First Time.",
+        "cardCopy": "From trade license processing to flexi-desk office solutions, bank account introductions, and visa quota setup, we handle the administrative layer so you can focus on your business. Whether you're setting up Mainland or inside a Free Zone, we coordinate every step with the relevant authorities and keep you informed at each stage.",
+        "cardTag": "For foreign travel entrepreneurs and agency owners.",
+        "shortCopy": "Company Formation, Done Right the First Time.",
+        "description": "From trade license processing to flexi-desk solutions, bank introductions, and visa quota setup, we handle the administrative layer so you can focus on your business. Mainland or Free Zone, we coordinate every step and keep you informed.",
+        "idealFor": "Foreign travel entrepreneurs and agency owners.",
         "includes": [
-          "Dubai Mainland and Free Zone setup",
-          "Trade name reservation and license application",
-          "Memorandum of Association drafting",
-          "Office space / flexi-desk arrangement",
-          "Bank account opening guidance and visa quota setup"
+          "Company formation: Mainland and Free Zone",
+          "Trade license processing and activity approval",
+          "Office and flexi-desk solution coordination",
+          "Business bank account introduction",
+          "Visa quota and immigration setup support"
         ],
-        "price": "Packages from AED 8,999",
-        "cta": "Start My Business",
-        "whatsappMessage": "Hi, I want to set up a business in Dubai."
+        "price": "Setup packages quoted per structure",
+        "cta": "Start My UAE Setup",
+        "whatsappMessage": "Hi, I want tourism-focused business setup support in Dubai."
       },
-      "proServices": {
-        "title": "PRO Services, Full Document Clearance",
-        "shortCopy": "Government departments, attestations, and document clearance, handled by our experienced PRO team.",
-        "description": "Our PRO team visits the required ministries, courts, and government offices on your behalf, saving you days of queuing and navigating complex processes.",
+      "bankingIntroductions": {
+        "title": "Banking & Financial Introductions",
+        "cardHeadline": "Open for Business, Financially.",
+        "cardCopy": "Getting a UAE business bank account as a foreign-owned company is one of the most frustrating steps in any market entry. We've built relationships with banking officers who understand the travel and tourism sector. We also connect you with payment gateway providers suited for agency transactions and international remittances, so your financial infrastructure is ready before your first client books.",
+        "cardTag": "Business banking · Payment gateways · Corporate introductions",
+        "shortCopy": "Open for Business, Financially.",
+        "description": "We've built relationships with banking officers who understand travel and tourism. We connect you with corporate banking contacts and payment gateway providers suited for agency transactions and international remittances.",
+        "idealFor": "Newly licensed travel and tourism companies needing financial infrastructure.",
         "includes": [
-          "All government ministry visits",
-          "Document attestation (MOFA, embassies)",
-          "Certificate attestation (educational, marriage, birth)",
-          "Police clearance certificate and NOC applications"
+          "Business bank account opening assistance",
+          "Payment gateway solutions for travel agencies",
+          "International transaction support guidance",
+          "Corporate banking introductions with relevant institutions",
+          "Documentation preparation for bank compliance"
         ],
-        "price": "From AED 150 per transaction",
-        "cta": "Book PRO Services",
-        "whatsappMessage": "Hi, I need PRO or document clearance services."
+        "price": "Advisory fees apply per case",
+        "cta": "Arrange a Banking Introduction",
+        "whatsappMessage": "Hi, I need banking and payment support for my UAE travel business."
       },
-      "documentTyping": {
-        "title": "Document Typing, All Government Forms",
-        "shortCopy": "Every UAE government form, typed correctly in Arabic and English. No errors. No rejections.",
-        "description": "A single typing error on a UAE government form can cause delays, fines, or outright rejection. Our document typing service ensures every form is completed correctly.",
+      "dealStructuring": {
+        "title": "Negotiation & Deal Structuring",
+        "cardHeadline": "We Negotiate. You Close.",
+        "cardCopy": "We don't just introduce parties and disappear. If you need us in the room, or on the call, during commercial negotiations, we're there. We help structure pricing models, commission frameworks, and B2B agreements that protect your interests and create long-term value. Our involvement is flexible: we can lead, support, or simply coordinate depending on what the deal requires.",
+        "cardTag": "Optional full support or introduction-only model available.",
+        "shortCopy": "We Negotiate. You Close.",
+        "description": "If you need us during commercial negotiations, we're there. We structure pricing models, commission frameworks, and B2B agreements that protect your interests. We can lead, support, or coordinate depending on what the deal requires.",
+        "idealFor": "Businesses ready to formalise a UAE partnership or supplier agreement.",
         "includes": [
-          "Visa application forms and labour contracts",
-          "Tenancy contracts (Ejari) and power of attorney",
-          "Business letters, NOC letters, and affidavits",
-          "MOA / partnership agreements and court documents"
+          "Partnership negotiation support",
+          "B2B agreement structuring",
+          "Pricing and commission model guidance",
+          "Contract coordination between parties",
+          "Flexible full support or introduction-only engagement"
         ],
-        "price": "From AED 25 per page",
-        "cta": "Get My Documents Typed",
-        "whatsappMessage": "Hi, I need document typing services."
+        "price": "Engagement scoped per deal",
+        "cta": "Structure My Partnership",
+        "whatsappMessage": "Hi, I need help structuring a B2B travel partnership in the UAE."
       },
-      "translation": {
-        "title": "Translation Services, Legal & General",
-        "shortCopy": "Certified Arabic ↔ English translations and general document translation in multiple languages.",
-        "description": "Many UAE processes require officially translated documents. We provide certified legal translations accepted by UAE courts and government, plus general translations for personal documents.",
+      "visaCollaboration": {
+        "title": "Visa Business Collaboration",
+        "cardHeadline": "White-Label Visa Services, Backed by Licensed UAE Partners.",
+        "cardCopy": "If your business processes visas for UAE-bound travelers, we can connect you with licensed UAE entities for bulk processing partnerships and white-label models. This means your brand, your client relationships, powered by fully compliant UAE infrastructure on the back end. A structure used by some of the most active visa agencies operating in the Gulf corridor.",
+        "cardTag": "Visa agents · Foreign operators · Bulk processing",
+        "shortCopy": "White-Label Visa Services, Backed by Licensed UAE Partners.",
+        "description": "We connect you with licensed UAE entities for bulk processing partnerships and white-label models. Your brand, your client relationships, powered by fully compliant UAE infrastructure on the back end.",
+        "idealFor": "Visa agents and foreign operators seeking bulk processing partnerships.",
         "includes": [
-          "Birth, marriage, and divorce certificates",
-          "Educational degrees and employment contracts",
-          "Arabic ↔ English | Urdu | Hindi | Tagalog | Bengali | Malayalam",
-          "Certified translations accepted by UAE authorities"
+          "Connecting foreign agents with licensed UAE visa providers",
+          "Bulk visa processing partnership introductions",
+          "White-label visa service model guidance",
+          "Commercial terms framework for agent-to-provider deals",
+          "Compliance and licensing fit review"
         ],
-        "price": "From AED 40 per page",
-        "cta": "Request Translation",
-        "whatsappMessage": "Hi, I need a document translation."
+        "price": "Quoted based on volume and model",
+        "cta": "Explore Visa Partnerships",
+        "whatsappMessage": "Hi, I am looking for UAE visa business collaboration support."
       },
-      "ejari": {
-        "title": "Ejari Registration & Renewal",
-        "shortCopy": "Ejari tenancy contract registration, required for residency visas, Emirates ID, and utilities setup.",
-        "description": "Ejari is mandatory for anyone renting in Dubai. Without it, you cannot process your residence visa, Emirates ID, or connect DEWA utilities. We register your Ejari quickly and correctly.",
+      "corporatePro": {
+        "title": "Corporate & PRO Services",
+        "cardHeadline": "Government. Documents. Done.",
+        "cardCopy": "DED approvals, immigration filings, MOHRE registrations, document clearing, trade license amendments. The administrative machinery of doing business in the UAE is extensive. Our PRO team navigates it on your behalf, liaising directly with government departments and ensuring your paperwork moves without delay or error.",
+        "cardTag": "Advanced tier, available as standalone or bundled.",
+        "shortCopy": "Government. Documents. Done.",
+        "description": "DED approvals, immigration filings, MOHRE registrations, document clearing, trade license amendments. Our PRO team navigates the UAE administrative machinery on your behalf.",
+        "idealFor": "Licensed travel businesses needing ongoing government liaison.",
         "includes": [
-          "New Ejari registration",
-          "Ejari renewal",
-          "Ejari cancellation on vacating a property"
+          "Government approvals: DED, Immigration, MOHRE",
+          "Document clearing and official submissions",
+          "Trade license amendments and activity updates",
+          "Legal documentation support and coordination",
+          "PRO representation for established entities"
         ],
-        "price": "From AED 220 | Same day in most cases",
-        "cta": "Register My Ejari",
-        "whatsappMessage": "Hi, I need help with Ejari registration."
-      },
-      "medicalInsurance": {
-        "title": "Medical & Stamping Insurance",
-        "shortCopy": "UAE visa-required health insurance and stamping insurance, arranged quickly.",
-        "description": "UAE residence visa processing requires valid health insurance. We arrange both basic stamping insurance and comprehensive medical insurance plans for you and your family.",
-        "includes": [
-          "Basic stamping insurance (visa processing requirement)",
-          "DHA-approved individual health insurance plans",
-          "Family health insurance packages",
-          "Company group health insurance"
-        ],
-        "price": "From AED 600/year",
-        "cta": "Get My Insurance",
-        "whatsappMessage": "Hi, I need help with visa or medical insurance in UAE."
+        "price": "Per transaction or monthly retainer",
+        "cta": "Request PRO Support",
+        "whatsappMessage": "Hi, I need corporate and PRO services for my UAE travel business."
       }
     }
   },
   "about": {
     "hero": {
-      "title": "Built for the People Who Make Dubai Home.",
-      "subtitle": "A&H Travel and Tourism was founded with one purpose, to make travel and life in the UAE smoother, faster, and more affordable for everyone who calls Dubai home."
+      "title": "About RDA Commercial Broker LLC",
+      "subtitle": "We connect global travel ambition with UAE execution."
     },
     "mission": {
       "title": "Our Mission",
-      "text": "To provide reliable, convenient, and customer-focused travel and visa solutions by helping individuals, families, and businesses achieve smooth and stress-free travel experiences through professional service, trusted guidance, and personalized support."
+      "text": "To be the most trusted commercial broker for travel, tourism, and visa businesses entering and growing in the UAE."
     },
     "vision": {
       "title": "Our Vision",
-      "text": "To become a trusted and leading travel and tourism partner in Dubai, recognized for excellence, reliability, and customer satisfaction while connecting people to global opportunities and unforgettable travel experiences."
+      "text": "A UAE travel market where every serious international operator has access to verified partners, clear structures, and honest guidance."
     },
     "story": {
       "title": "Our Story",
-      "p1": "We started in International City, one of Dubai's most diverse and vibrant communities, because that's where the need was greatest. Thousands of families, workers, and entrepreneurs navigating a new country, a new system, and a new life.",
-      "p2": "A&H was built to serve those people. Not with complicated processes or hidden costs, but with honest, fast, and professional service in the languages our community speaks.",
-      "p3": "Today, we handle everything from air tickets to employment visas, desert safaris to business setups. Over 2,500 clients have trusted us with their most important journeys and documents. We take that trust seriously."
+      "p1": "Dubai is one of the world's most connected travel hubs. It is also one of the most structured. Foreign businesses arrive with strong products and global client bases, but without the local licenses, partners, and commercial relationships that make the UAE market work.",
+      "p2": "RDA Commercial Broker LLC was built for that gap. We are not a travel agency selling tickets. We are not a visa counter processing applications. We are the commercial layer in between: the introductions, the structure, the strategy, and the support that turns international intent into UAE reality."
     },
-    "team": {
-      "title": "Meet Our Team",
-      "subtitle": "The people behind every ticket, visa, and document we handle for you.",
-      "members": {
-        "rezaul": {
-          "name": "Rezaul Karim",
-          "role": "Travel Consultant"
-        },
-        "cherry": {
-          "name": "Cherry Win",
-          "role": "Travel Consultant"
-        },
-        "angelika": {
-          "name": "Angelika Fernandez",
-          "role": "Social Media Manager"
-        },
-        "saiful": {
-          "name": "Saiful Islam",
-          "role": "Marketing Manager"
-        }
-      }
-    },
-    "gallery": {
-      "title": "Our Office & Work",
-      "subtitle": "A look inside A&H Travel and Tourism in International City, Dubai.",
-      "imageAlt": "A&H Travel office photo {n}"
-    },
-    "values": {
-      "title": "Our Values",
-      "honesty": {
-        "title": "Honesty First",
-        "desc": "We tell you exactly what's needed, what it costs, and how long it takes. No surprises."
-      },
-      "community": {
-        "title": "Community Rooted",
-        "desc": "We're based in International City and proud of it. We serve Dubai's full diversity of expat community."
-      },
-      "excellence": {
-        "title": "Excellence in Execution",
-        "desc": "Every visa, every ticket, every document is handled as if it's our own. We don't cut corners."
-      },
-      "accessible": {
-        "title": "Always Accessible",
-        "desc": "WhatsApp us anytime. We respond fast, because your deadlines are real and your time matters."
-      }
-    },
-    "partners": {
-      "title": "Trusted Partners"
+    "model": {
+      "title": "The Brokerage Model",
+      "body": "We introduce. We advise. We facilitate. The businesses you meet through us are the ones who execute the work. That clarity keeps every relationship honest and every deal commercially sound."
     }
   },
   "contact": {
     "hero": {
-      "title": "We're One Message Away.",
-      "subtitle": "Visit us in International City, call us, email us, or just send a WhatsApp. We'll get back to you fast."
+      "title": "Book a Discovery Call",
+      "subtitle": "Tell us about your business, your market, and what you are trying to build in the UAE. We respond within one business day."
     },
-    "hours": "Open 7 days a week | Sat–Thu: 9am–9pm | Fri: 2pm–9pm",
+    "hours": "Sun–Thu: 9am–6pm | Sat: 10am–4pm",
     "formIntro": {
-      "title": "Tell Us What You Need.",
-      "body": "Fill in the form below and our team will get back to you within a few hours, or just WhatsApp us directly for a faster response."
+      "title": "Start the Conversation",
+      "body": "Share a few details below and our team will be in touch to schedule your discovery call. All enquiries are treated confidentially."
     },
+    "confidentialNote": "Sharing your plans does not commit you to any service or partnership.",
     "form": {
-      "name": "Your Full Name",
-      "phone": "Phone Number (with country code)",
-      "email": "Email Address",
-      "service": "Service Needed",
+      "name": "Full Name",
+      "country": "Country",
+      "businessType": "Business Type",
       "message": "Your Message",
-      "selectService": "Select a service",
-      "services": {
-        "airTicketing": "Air Ticketing",
-        "hotelBooking": "Hotel Booking",
-        "tourPackage": "Tour Package",
-        "employmentVisa": "Employment Visa",
-        "touristVisa": "Tourist Visa",
-        "umrahPackage": "Umrah Package",
-        "desertSafari": "Desert Safari",
-        "documentTyping": "Document Typing",
-        "businessSetup": "Business Setup",
-        "amerServices": "Amer Services",
+      "selectBusinessType": "Select your business type",
+      "businessTypes": {
+        "travelAgency": "Travel Agency",
+        "tourOperator": "Tour Operator",
+        "visaProvider": "Visa Provider",
+        "investor": "Investor",
         "other": "Other"
       }
     },
     "info": {
-      "title": "Visit Us",
+      "title": "Reach Us",
       "addressAr": "إنجلترا كلاستر، المدينة العالمية، دبي، الإمارات العربية المتحدة"
+    }
+  },
+  "privacy": {
+    "hero": {
+      "title": "Privacy Policy",
+      "subtitle": "How we collect, use, and protect your information."
+    },
+    "sections": {
+      "intro": {
+        "title": "Overview",
+        "body": "RDA Commercial Broker LLC respects your privacy. This policy explains what information we collect when you use our website or contact us, and how we use it."
+      },
+      "collect": {
+        "title": "Information We Collect",
+        "body": "When you submit our contact form, we collect your name, country, business type, and message. We may also collect standard technical data such as browser type and pages visited through standard analytics tools."
+      },
+      "use": {
+        "title": "How We Use Your Information",
+        "body": "We use your information solely to respond to enquiries, schedule discovery calls, and improve our services. We do not sell your data to third parties."
+      },
+      "contact": {
+        "title": "Contact",
+        "body": "For privacy-related questions, email us at contact@rdacommercial.com or reach us via WhatsApp."
+      }
     }
   }
 }

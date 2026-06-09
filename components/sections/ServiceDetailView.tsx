@@ -11,9 +11,11 @@ import { useTranslations } from "next-intl";
 type ServiceItem = {
   id: string;
   titleKey: string;
+  cardHeadlineKey?: string;
   shortCopyKey: string;
   descriptionKey: string;
   includesKey: string;
+  idealForKey?: string;
   priceKey: string;
   ctaKey: string;
   whatsappMessageKey: string;
@@ -21,7 +23,7 @@ type ServiceItem = {
 };
 
 type Props = {
-  namespace: "tourism" | "admin";
+  namespace: "commercial";
   service: ServiceItem;
 };
 
@@ -31,10 +33,9 @@ export function ServiceDetailView({ namespace, service }: Props) {
   const tCarousel = useTranslations("servicesCarousel");
 
   const title = t(service.titleKey);
+  const cardHeadline = service.cardHeadlineKey ? t(service.cardHeadlineKey) : null;
   const includes = t.raw(service.includesKey) as string[];
   const whatsappMsg = t(service.whatsappMessageKey);
-  const eyebrow =
-    namespace === "tourism" ? tCarousel("tourismEyebrow") : tCarousel("adminEyebrow");
 
   return (
     <article className="grid gap-10 lg:grid-cols-12 lg:gap-14">
@@ -58,8 +59,15 @@ export function ServiceDetailView({ namespace, service }: Props) {
 
       <div className="flex flex-col lg:col-span-7">
         <RevealOnScroll delay={0.05}>
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">{eyebrow}</p>
-          <h1 className="mt-3 font-lato text-3xl font-semibold leading-tight text-navy md:text-4xl lg:text-[2.75rem]">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">
+            {tCarousel("commercialEyebrow")}
+          </p>
+          {cardHeadline ? (
+            <p className="mt-3 font-heading text-xl font-semibold text-gold md:text-2xl">
+              {cardHeadline}
+            </p>
+          ) : null}
+          <h1 className="mt-3 font-heading text-3xl font-semibold leading-tight text-navy md:text-4xl lg:text-[2.75rem]">
             {title}
           </h1>
           <p className="mt-4 text-lg font-medium leading-relaxed text-charcoal/75 md:text-xl">
@@ -71,11 +79,17 @@ export function ServiceDetailView({ namespace, service }: Props) {
           <p className="mt-6 leading-relaxed text-charcoal/80 md:text-lg">
             {t(service.descriptionKey)}
           </p>
+          {service.idealForKey && (
+            <p className="mt-4 rounded-xl bg-gold/5 px-4 py-3 text-sm text-navy md:text-base">
+              <span className="font-semibold">{tCommon("idealFor")} </span>
+              {t(service.idealForKey)}
+            </p>
+          )}
         </RevealOnScroll>
 
         <RevealOnScroll delay={0.15}>
           <div className="mt-8 rounded-2xl border border-charcoal/5 bg-white p-6 shadow-sm md:p-8">
-            <h2 className="font-lato text-lg font-semibold text-navy">{tCommon("whatsIncluded")}</h2>
+            <h2 className="font-heading text-lg font-semibold text-navy">{tCommon("whatsIncluded")}</h2>
             <ul className="mt-5 grid gap-3 sm:grid-cols-2">
               {includes.map((item) => (
                 <li

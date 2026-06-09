@@ -4,7 +4,7 @@ import { forwardRef, type ButtonHTMLAttributes } from "react";
 export type ButtonVariant = "gold" | "outline-white" | "outline-navy" | "ghost";
 
 const variants: Record<ButtonVariant, string> = {
-  gold: "bg-gold text-navy hover:bg-gold/90 shadow-lg shadow-gold/20",
+  gold: "bg-gold text-white hover:bg-gold/90 shadow-lg shadow-gold/25",
   "outline-white":
     "border-2 border-white/90 text-white hover:bg-white/10 backdrop-blur-sm",
   "outline-navy":

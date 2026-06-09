@@ -1,13 +1,12 @@
-import { adminServices } from "@/lib/services/admin";
-import { holidayDestinations, tourismServices } from "@/lib/services/tourism";
-import { adminServicePath, tourismServicePath } from "@/lib/services/utils";
+import { commercialServices } from "@/lib/services/commercial";
+import { commercialServicePath } from "@/lib/services/utils";
 
-export type MegaMenuId = "tourism" | "admin";
+export type MegaMenuId = "commercial";
 
 export type MegaMenuLink = {
   href: string;
   labelKey: string;
-  namespace: "tourism" | "admin" | "navMenu";
+  namespace: "commercial" | "navMenu";
   large?: boolean;
 };
 
@@ -23,89 +22,47 @@ export type MegaMenuConfig = {
   columns: MegaMenuColumn[];
 };
 
-const tourismFeatured = ["airTicketing", "umrahPackages", "desertSafari", "holidayPackages"];
+const commercialFeatured = [
+  "businessMatching",
+  "partnershipSetup",
+  "marketEntryStrategy",
+  "businessSetup",
+];
 
-const adminFeatured = ["employmentVisa", "familyVisa", "touristVisa", "businessSetup"];
-
-function tourismServiceLink(id: string, serviceKey: string, large = false): MegaMenuLink {
+function commercialServiceLink(id: string, serviceKey: string, large = false): MegaMenuLink {
   return {
-    href: tourismServicePath(id),
+    href: commercialServicePath(id),
     labelKey: `services.${serviceKey}.title`,
-    namespace: "tourism",
+    namespace: "commercial",
     large,
   };
 }
 
-function adminServiceLink(id: string, serviceKey: string, large = false): MegaMenuLink {
-  return {
-    href: adminServicePath(id),
-    labelKey: `services.${serviceKey}.title`,
-    namespace: "admin",
-    large,
-  };
-}
-
-const tourismServiceKeyById = Object.fromEntries(
-  tourismServices.map((s) => [s.id, s.titleKey.replace("services.", "").replace(".title", "")])
-) as Record<string, string>;
-
-const adminServiceKeyById = Object.fromEntries(
-  adminServices.map((s) => [s.id, s.titleKey.replace("services.", "").replace(".title", "")])
+const commercialServiceKeyById = Object.fromEntries(
+  commercialServices.map((s) => [s.id, s.titleKey.replace("services.", "").replace(".title", "")])
 ) as Record<string, string>;
 
 export const megaMenus: MegaMenuConfig[] = [
   {
-    id: "tourism",
-    pageHref: "/tourism",
-    exploreAllKey: "exploreAllTourism",
+    id: "commercial",
+    pageHref: "/services",
+    exploreAllKey: "exploreAllServices",
     columns: [
       {
-        headingKey: "exploreTourism",
+        headingKey: "exploreServices",
         links: [
-          { href: "/tourism", labelKey: "exploreAllTourism", namespace: "navMenu", large: true },
-          ...tourismFeatured.map((key) => {
-            const id = tourismServices.find((s) => s.titleKey.includes(key))!.id;
-            return tourismServiceLink(id, key, true);
+          { href: "/services", labelKey: "exploreAllServices", namespace: "navMenu", large: true },
+          ...commercialFeatured.map((key) => {
+            const s = commercialServices.find((x) => x.titleKey.includes(key))!;
+            return commercialServiceLink(s.id, key, true);
           }),
         ],
       },
       {
-        headingKey: "allTourism",
-        links: tourismServices.map((s) => {
-          const key = tourismServiceKeyById[s.id];
-          return tourismServiceLink(s.id, key);
-        }),
-      },
-      {
-        headingKey: "destinations",
-        links: holidayDestinations.map((dest) => ({
-          href: tourismServicePath("holiday-packages"),
-          labelKey: `services.holidayPackages.destinations.${dest}.title`,
-          namespace: "tourism",
-        })),
-      },
-    ],
-  },
-  {
-    id: "admin",
-    pageHref: "/admin-services",
-    exploreAllKey: "exploreAllAdmin",
-    columns: [
-      {
-        headingKey: "exploreAdmin",
-        links: [
-          { href: "/admin-services", labelKey: "exploreAllAdmin", namespace: "navMenu", large: true },
-          ...adminFeatured.map((key) => {
-            const s = adminServices.find((x) => x.titleKey.includes(key))!;
-            return adminServiceLink(s.id, key, true);
-          }),
-        ],
-      },
-      {
-        headingKey: "allAdmin",
-        links: adminServices.map((s) => {
-          const key = adminServiceKeyById[s.id];
-          return adminServiceLink(s.id, key);
+        headingKey: "allServices",
+        links: commercialServices.map((s) => {
+          const key = commercialServiceKeyById[s.id];
+          return commercialServiceLink(s.id, key);
         }),
       },
     ],
@@ -118,7 +75,4 @@ export const simpleNavLinks = [
   { href: "/contact", key: "contact" },
 ] as const;
 
-export const megaNavItems = [
-  { id: "tourism" as const, key: "tourism" },
-  { id: "admin" as const, key: "admin" },
-] as const;
+export const megaNavItems = [{ id: "commercial" as const, key: "services" }] as const;

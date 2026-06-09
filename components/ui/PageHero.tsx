@@ -34,7 +34,7 @@ export function PageHero({
       />
       <div className="absolute inset-0 bg-navy/70" />
       <div className="relative z-10 mx-auto max-w-4xl px-4 py-16 text-center text-white md:px-8 md:py-20">
-        <h1 className="font-lato text-4xl font-semibold md:text-5xl lg:text-6xl">{title}</h1>
+        <h1 className="font-heading text-4xl font-semibold md:text-5xl lg:text-6xl">{title}</h1>
         {subtitle ? (
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/85">{subtitle}</p>
         ) : null}

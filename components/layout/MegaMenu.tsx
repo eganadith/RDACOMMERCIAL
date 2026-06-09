@@ -19,15 +19,12 @@ function MenuLink({
   onNavigate?: () => void;
 }) {
   const tNavMenu = useTranslations("navMenu");
-  const tTourism = useTranslations("tourism");
-  const tAdmin = useTranslations("admin");
+  const tCommercial = useTranslations("commercial");
 
   const label =
     link.namespace === "navMenu"
       ? tNavMenu(link.labelKey)
-      : link.namespace === "tourism"
-        ? tTourism(link.labelKey)
-        : tAdmin(link.labelKey);
+      : tCommercial(link.labelKey);
 
   return (
     <Link

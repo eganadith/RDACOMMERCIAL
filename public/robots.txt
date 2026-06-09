@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Host
-Host: https://ahtraveltourism.com
+Host: https://rdacommercial.com
 
 # Sitemaps
-Sitemap: https://ahtraveltourism.com/sitemap.xml
+Sitemap: https://rdacommercial.com/sitemap.xml

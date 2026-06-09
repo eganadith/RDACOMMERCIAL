@@ -35,6 +35,19 @@ export const imagePaths = {
   ejari: "/images/ejari.webp",
   drivingLicense: "/images/admin-office.webp",
   medicalInsurance: "/images/medical-insurance.webp",
+  businessMatching: "/images/tour-packages.webp",
+  partnershipSetup: "/images/admin-visa.webp",
+  marketEntryStrategy: "/images/business-setup-dubai.webp",
+  commercialBusinessSetup: "/images/business-setup.webp",
+  bankingIntroductions: "/images/admin-office.webp",
+  dealStructuring: "/images/pro.webp",
+  visaCollaboration: "/images/tourist-visa.webp",
+  corporatePro: "/images/document-typing.webp",
+  investmentExpansion: "/images/tourism-hero.webp",
+  commercialHero: "/images/hero-dubai.webp",
+  commercialCta: "/images/cta-dubai.webp",
+  commercialHub: "/images/business-setup-dubai.webp",
+  aboutHero: "/images/about/gallery-02.webp",
 } as const;
 
 export type ImageKey = keyof typeof imagePaths;

@@ -1,13 +1,15 @@
+import { COMPANY } from "@/lib/constants";
+
 export function getLocalBusinessSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": "TravelAgency",
-    name: "A&H Travel and Tourism LLC",
+    "@type": "ProfessionalService",
+    name: COMPANY.name,
     description:
-      "Premium travel, tourism, visa and admin services in Dubai, UAE.",
-    url: "https://ahtraveltourism.com",
+      "Commercial brokerage for travel agencies, tour operators, and visa providers entering the UAE market.",
+    url: COMPANY.website,
     telephone: "+971-52-961-5154",
-    email: "contact@ahtraveltourism.com",
+    email: COMPANY.email,
     address: {
       "@type": "PostalAddress",
       streetAddress: "England Cluster, International City",
@@ -23,9 +25,14 @@ export function getLocalBusinessSchema() {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
       opens: "09:00",
-      closes: "19:00",
+      closes: "18:00",
     },
-    priceRange: "$$",
-    areaServed: "AE",
+    areaServed: ["AE", "International"],
+    serviceType: [
+      "Business Matching",
+      "Market Entry Strategy",
+      "Partnership Setup",
+      "Commercial Brokerage",
+    ],
   };
 }

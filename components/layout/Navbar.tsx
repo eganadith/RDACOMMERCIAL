@@ -5,7 +5,7 @@ import { LanguageSwitcher } from "@/components/layout/LanguageSwitcher";
 import { MegaMenu } from "@/components/layout/MegaMenu";
 import { Button } from "@/components/ui/Button";
 import { Logo } from "@/components/ui/Logo";
-import { SOCIAL } from "@/lib/constants";
+import { COMPANY, SOCIAL } from "@/lib/constants";
 import {
   megaMenus,
   megaNavItems,
@@ -20,8 +20,7 @@ import { useEffect, useState } from "react";
 
 export function Navbar() {
   const t = useTranslations("nav");
-  const tTourism = useTranslations("tourism");
-  const tAdmin = useTranslations("admin");
+  const tCommercial = useTranslations("commercial");
   const tCommon = useTranslations("common");
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -72,11 +71,11 @@ export function Navbar() {
             <Logo height={44} priority background={lightNav ? "light" : "dark"} />
             <span
               className={cn(
-                "hidden font-lato text-lg font-semibold sm:block",
+                "hidden font-heading text-lg font-semibold sm:block",
                 lightNav ? "text-navy" : "text-white"
               )}
             >
-              A&H Travel
+              {COMPANY.shortName}
             </span>
           </Link>
 
@@ -125,19 +124,14 @@ export function Navbar() {
 
           <div className="relative z-50 flex items-center gap-2 sm:gap-3">
             <LanguageSwitcher />
-            <a
-              href={SOCIAL.whatsapp}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hidden sm:block"
-            >
+            <Link href="/contact" className="hidden sm:block">
               <Button
                 variant={lightNav ? "gold" : "outline-white"}
                 className="!px-4 !py-2 text-xs sm:!px-5 sm:text-sm"
               >
-                {tCommon("whatsappChat")}
+                {t("bookDiscoveryCall")}
               </Button>
-            </a>
+            </Link>
             <button
               type="button"
               className={cn("rounded-lg p-2 lg:hidden", lightNav ? "text-navy" : "text-white")}
@@ -173,7 +167,7 @@ export function Navbar() {
               <Link
                 href="/"
                 onClick={closeMenus}
-                className="border-b border-white/10 py-4 font-lato text-2xl text-white hover:text-gold"
+                className="border-b border-white/10 py-4 font-heading text-2xl text-white hover:text-gold"
               >
                 {t("home")}
               </Link>
@@ -193,12 +187,12 @@ export function Navbar() {
                   <div key={menu.id} className="border-b border-white/10">
                     <button
                       type="button"
-                      className="flex w-full items-center justify-between py-4 font-lato text-2xl text-white"
+                      className="flex w-full items-center justify-between py-4 font-heading text-2xl text-white"
                       onClick={() =>
                         setMobileExpanded(expanded ? null : menu.id)
                       }
                     >
-                      {t(menu.id)}
+                      {t(menu.id === "commercial" ? "services" : menu.id)}
                       <ChevronDown
                         className={cn(
                           "h-6 w-6 transition-transform",
@@ -219,28 +213,20 @@ export function Navbar() {
                             onClick={closeMenus}
                             className="mb-3 block text-lg font-semibold text-gold"
                           >
-                            {menu.id === "tourism"
-                              ? tTourism("servicesTitle")
-                              : tAdmin("servicesTitle")}
+                            {tCommercial("servicesTitle")}
                           </Link>
                           <ul className="space-y-2 pl-1">
-                            {serviceLinks.map((link) => {
-                              const label =
-                                link.namespace === "tourism"
-                                  ? tTourism(link.labelKey)
-                                  : tAdmin(link.labelKey);
-                              return (
-                                <li key={link.href}>
-                                  <Link
-                                    href={link.href}
-                                    onClick={closeMenus}
-                                    className="block py-1.5 text-sm text-white/85 hover:text-gold"
-                                  >
-                                    {label}
-                                  </Link>
-                                </li>
-                              );
-                            })}
+                            {serviceLinks.map((link) => (
+                              <li key={link.href}>
+                                <Link
+                                  href={link.href}
+                                  onClick={closeMenus}
+                                  className="block py-1.5 text-sm text-white/85 hover:text-gold"
+                                >
+                                  {tCommercial(link.labelKey)}
+                                </Link>
+                              </li>
+                            ))}
                           </ul>
                         </motion.div>
                       )}
@@ -256,7 +242,7 @@ export function Navbar() {
                     key={link.key}
                     href={link.href}
                     onClick={closeMenus}
-                    className="border-b border-white/10 py-4 font-lato text-2xl text-white hover:text-gold"
+                    className="border-b border-white/10 py-4 font-heading text-2xl text-white hover:text-gold"
                   >
                     {t(link.key)}
                   </Link>

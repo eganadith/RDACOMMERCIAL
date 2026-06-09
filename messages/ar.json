@@ -1,733 +1,414 @@
 {
   "metadata": {
     "home": {
-      "title": "ايه اند اتش للسياحة ش.ذ.م.م | شريكك الموثوق للسفر والتأشيرات في دبي",
-      "description": "تذاكر طيران، تأشيرات الإمارات، باقات العمرة، سفاري الصحراء، تأشيرات العمل، الهوية الإماراتية، طباعة المستندات وإنشاء الأعمال, كل ذلك من المدينة العالمية، دبي.",
-      "keywords": "وكالة سفر دبي، تأشيرة عمل دبي، باقات عمرة الإمارات، تأشيرة سياحية دبي، سفاري صحراء دبي، طباعة مستندات المدينة العالمية دبي"
+      "title": "RDA Commercial Broker LLC | UAE Travel & Tourism Market Entry",
+      "description": "Commercial brokerage for travel agencies, tour operators, and visa providers entering Dubai. Business matching, partnership setup, licensing, banking introductions, and deal structuring.",
+      "keywords": "UAE travel business setup, Dubai tourism license, travel agency partnership Dubai, visa business UAE, commercial broker Dubai, B2B travel UAE, market entry Dubai tourism"
     },
-    "tourism": {
-      "title": "خدمات السياحة | ايه اند اتش للسفر دبي",
-      "description": "حجز تذاكر الطيران والفنادق، العمرة، سفاري الصحراء، باقات العطلات إلى آسيا وأوروبا، الرحلات البحرية، وتأمين السفر من دبي."
-    },
-    "admin": {
-      "title": "خدمات الإدارة والتأشيرات | ايه اند اتش للسفر دبي",
-      "description": "تأشيرة العمل، تأشيرة العائلة، التأشيرة السياحية، تأشيرة شنغن، تسهيل، عامر، الهوية الإماراتية، دائرة التنمية الاقتصادية، إنشاء الأعمال، خدمات العلاقات الحكومية وطباعة المستندات في دبي."
+    "services": {
+      "title": "Commercial Brokerage Services | RDA Commercial Broker Dubai",
+      "description": "Eight commercial services for global travel businesses entering the UAE: matching, partnerships, market entry, setup, banking, deal structuring, visa collaboration, and PRO."
     },
     "about": {
-      "title": "عن ايه اند اتش للسياحة ش.ذ.م.م | دبي",
-      "description": "مهمتنا ورؤيتنا وقصتنا, شريكك الموثوق للسفر والإدارة في المدينة العالمية، دبي."
+      "title": "About RDA Commercial Broker LLC | Dubai",
+      "description": "We connect global travel ambition with UAE execution. Commercial brokerage for businesses entering the Dubai travel, tourism, and visa market."
     },
     "contact": {
-      "title": "تواصل مع ايه اند اتش للسفر | المدينة العالمية، دبي",
-      "description": "زرنا، اتصل بنا أو راسلنا على واتساب في المدينة العالمية. مفتوحون 7 أيام في الأسبوع لاستفسارات السفر والتأشيرات."
+      "title": "Book a Discovery Call | RDA Commercial Broker",
+      "description": "Tell us about your business and what you are building in the UAE. We respond within one business day."
+    },
+    "privacy": {
+      "title": "Privacy Policy | RDA Commercial Broker LLC",
+      "description": "How RDA Commercial Broker LLC collects, uses, and protects your information."
     }
   },
   "nav": {
-    "home": "الرئيسية",
-    "tourism": "خدمات السياحة",
-    "admin": "خدمات الإدارة",
-    "about": "من نحن",
-    "contact": "تواصل معنا",
-    "whatsapp": "راسلنا على واتساب"
+    "home": "Home",
+    "services": "Services",
+    "about": "About Us",
+    "contact": "Contact",
+    "whatsapp": "WhatsApp Us",
+    "bookDiscoveryCall": "Book a Discovery Call"
   },
   "servicesCarousel": {
-    "subtitle": "اضغط على أي خدمة لعرض التفاصيل الكاملة والأسعار وطريقة الحجز.",
-    "tourismEyebrow": "خدمة سياحية",
-    "adminEyebrow": "خدمة إدارية",
-    "learnMore": "اعرف المزيد",
-    "scrollPrev": "الخدمات السابقة",
-    "scrollNext": "الخدمات التالية",
-    "backToTourism": "جميع خدمات السياحة",
-    "backToAdmin": "جميع الخدمات الإدارية"
+    "subtitle": "Tap any service to see full details and how to enquire.",
+    "commercialEyebrow": "Commercial Service",
+    "learnMore": "Learn more",
+    "scrollPrev": "Previous services",
+    "scrollNext": "Next services",
+    "backToServices": "All Commercial Services"
   },
   "navMenu": {
-    "exploreTourism": "استكشف السياحة",
-    "allTourism": "جميع خدمات السياحة",
-    "destinations": "وجهات العطلات",
-    "exploreAllTourism": "استكشف جميع خدمات السياحة",
-    "exploreAdmin": "استكشف الخدمات الإدارية",
-    "allAdmin": "جميع الخدمات الإدارية",
-    "exploreAllAdmin": "استكشف جميع الخدمات الإدارية",
-    "whatsapp": "استفسار عبر واتساب",
-    "contact": "تواصل معنا"
+    "exploreServices": "Explore Services",
+    "allServices": "All Services",
+    "exploreAllServices": "Explore All Services",
+    "whatsapp": "WhatsApp Enquiry",
+    "contact": "Contact Us"
   },
   "footer": {
-    "tagline": "سفر راقٍ. تجارب استثنائية.",
-    "taglineSecondary": "الشريك الأكثر ثقة للسفر والإدارة في دبي",
-    "arabicName": "ايه اند اتش للسياحة ش.ذ.م.م",
-    "quickLinks": "روابط سريعة",
-    "services": "الخدمات",
-    "contact": "تواصل",
-    "copyright": "© {year} ايه اند اتش للسياحة ش.ذ.م.م. جميع الحقوق محفوظة.",
-    "credits": "صمم وطور بواسطة",
-    "tourismLink": "خدمات السياحة",
-    "adminLink": "الإدارة والتأشيرات",
-    "aboutLink": "من نحن",
-    "contactLink": "تواصل معنا"
+    "tagline": "We Move Opportunities.",
+    "taglineSecondary": "UAE Travel & Tourism Market Entry",
+    "arabicName": "آر دي ايه للوساطة التجارية ش.ذ.م.م",
+    "licensingNote": "Licensed Commercial Broker LLC · Dubai, UAE",
+    "privacyLink": "Privacy Policy",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contact": "Contact",
+    "copyright": "© {year} RDA Commercial Broker LLC. All rights reserved.",
+    "credits": "Designed and developed by",
+    "servicesLink": "Commercial Services",
+    "aboutLink": "About Us",
+    "contactLink": "Contact",
+    "serviceList": {
+      "matching": "Business Matching",
+      "partnerships": "Partnership Setup",
+      "marketEntry": "Market Entry Strategy",
+      "setup": "Business Setup Support"
+    }
   },
   "common": {
-    "tagline": "سفر راقٍ. تجارب استثنائية.",
-    "taglineSecondary": "الشريك الأكثر ثقة للسفر والإدارة في دبي",
-    "enquireNow": "استفسر الآن",
-    "exploreServices": "استكشف خدماتنا",
-    "whatsappUs": "راسلنا على واتساب الآن",
-    "whatsappChat": "تحدث معنا على واتساب",
-    "getStartedToday": "ابدأ اليوم",
-    "getInTouch": "تواصل معنا اليوم",
-    "learnMore": "اعرف المزيد",
-    "readMore": "اقرأ المزيد",
-    "whatsIncluded": "ما يشمله العرض:",
-    "submit": "أرسل استفساري",
-    "sending": "جاري الإرسال...",
-    "success": "شكراً لك! سنتواصل معك قريباً.",
-    "error": "حدث خطأ ما. يرجى المحاولة مرة أخرى أو مراسلتنا على واتساب.",
+    "tagline": "We Move Opportunities.",
+    "taglineSecondary": "UAE Travel & Tourism Market Entry",
+    "enquireNow": "Enquire Now",
+    "exploreServices": "Explore Our Services",
+    "bookDiscoveryCall": "Book a Discovery Call",
+    "startDiscoveryCall": "Start with a Discovery Call",
+    "whatsappUs": "WhatsApp Us Now",
+    "whatsappChat": "Chat With Us on WhatsApp",
+    "getStartedToday": "Get Started Today",
+    "getInTouch": "Get in Touch Today",
+    "learnMore": "Learn More",
+    "readMore": "Read More",
+    "whatsIncluded": "What's included:",
+    "idealFor": "Ideal for:",
+    "submit": "Send My Enquiry",
+    "sending": "Sending...",
+    "success": "Thank you! We will contact you shortly.",
+    "error": "Something went wrong. Please try again or WhatsApp us.",
     "phone": "+971 52 961 5154",
-    "email": "contact@ahtraveltourism.com",
-    "address": "إنجلترا كلاستر، المدينة العالمية، دبي، الإمارات العربية المتحدة",
-    "openWhatsApp": "افتح واتساب الآن",
-    "preferChat": "تفضّل المحادثة المباشرة؟",
-    "replyTime": "نرد عادةً خلال 30 دقيقة خلال ساعات العمل."
+    "email": "contact@rdacommercial.com",
+    "address": "England Cluster, International City, Dubai, UAE",
+    "openWhatsApp": "Open WhatsApp Now",
+    "preferChat": "Prefer to chat directly?",
+    "replyTime": "We typically reply within one business day."
   },
   "home": {
     "hero": {
-      "headline1": "العالم بانتظارك.",
-      "headline2": "ونحن نتولى كل شيء.",
-      "subheadline": "من عطلات الأحلام إلى تأشيرات دبي، وتذاكر الطيران إلى تأسيس الأعمال, ايه اند اتش للسياحة تجعل كل خطوة سلسة، من مكتبنا في قلب المدينة العالمية.",
-      "exploreServices": "استكشف خدماتنا",
-      "whatsappUs": "راسلنا على واتساب الآن",
-      "enableSound": "تشغيل الصوت",
-      "muteSound": "كتم الصوت"
+      "eyebrow": "Commercial Brokerage & Market Entry",
+      "headline1": "We Don't Just Move People.",
+      "headline2": "We Move Opportunities.",
+      "subheadline": "Strategic business connections for international travel agencies, tour operators, and visa providers entering the UAE market.",
+      "exploreServices": "Explore Our Services",
+      "bookDiscoveryCall": "Book a Discovery Call",
+      "enableSound": "Enable sound",
+      "muteSound": "Mute sound"
     },
-    "trustBar": {
-      "clients": "عملاء سعداء",
-      "destinations": "وجهات مغطاة",
-      "adminServices": "خدمات إدارية",
-      "availability": "متاحون 7 أيام في الأسبوع"
+    "whatWeDo": {
+      "body": "We act as a commercial bridge between global travel businesses and the UAE market. Whether you're an agency in Istanbul, a tour operator in Mumbai, or a visa services provider in Nairobi, we identify the right local partners, make verified introductions, and support you through the entire process. Our role is to open doors others don't know exist.",
+      "chips": {
+        "broker": "Licensed UAE Broker",
+        "sector": "Tourism & Visa Sector",
+        "b2b": "B2B Introductions Only"
+      }
     },
     "servicesOverview": {
-      "tourism": {
-        "headline": "اذهب إلى أي مكان. ولا تقلق بشأن شيء.",
-        "body": "سواء كانت عطلة عائلية إلى تايلاند، أو رحلة عمرة إلى مكة، أو سفاري صحراء هنا في دبي, نخطط لها ونحجزها ونجعلها لا تُنسى.",
-        "cta": "اطلع على جميع خدمات السياحة"
-      },
-      "admin": {
-        "headline": "أوراق الإمارات. بالطريقة الصحيحة.",
-        "body": "تأشيرات العمل، الهوية الإماراتية، طباعة المستندات، خدمات عامر، تأسيس الأعمال, نبسّط التعقيد حتى لا تضطر أنت لذلك.",
-        "cta": "اطلع على جميع الخدمات الإدارية"
-      }
+      "title": "What We Do",
+      "subtitle": "Eight focused service lines built for travel agencies, tour operators, visa providers, and entrepreneurs entering Dubai."
     },
-    "pillars": {
-      "title": "موثوقون من مئات العملاء في دبي",
-      "reliable": {
-        "title": "موثوقون",
-        "desc": "نلتزم دائماً. بلا اختصارات ولا تأخير. مستنداتك وخطط سفرك تُدار بمسؤولية كاملة."
-      },
-      "fast": {
-        "title": "سريعون",
-        "desc": "وقتك ثمين. نعالج معظم الخدمات أسرع من الجدول المعتاد, لأن الانتظار لا ينبغي أن يكون جزءاً من الخطة."
-      },
-      "affordable": {
-        "title": "بأسعار مناسبة",
-        "desc": "الخدمة المميزة لا تعني أسعاراً باهظة. نعمل مع كل ميزانية، من الرحلات الاقتصادية إلى أجنحة الفنادق الفاخرة."
-      },
-      "professional": {
-        "title": "محترفون",
-        "desc": "مرخصون وذوو خبرة ومتقنون لنظام الإمارات. فريقنا يتولى الإجراءات الحكومية حتى لا تضطر للتخمين."
-      }
-    },
-    "featured": {
-      "title": "خدمات مميزة",
-      "subtitle": "كل ما تحتاجه للسفر والحياة في الإمارات",
-      "airTicketing": {
-        "name": "تذاكر الطيران",
-        "desc": "سافر إلى أي مكان في العالم. نبحث في كل شركة طيران وكل مسار, ونحصل لك على أفضل سعر متاح بسرعة."
-      },
-      "employmentVisa": {
-        "name": "تأشيرة العمل",
-        "desc": "تأشيرات عمل إماراتية لمدة سنتين لجميع الجنسيات. نتولى العملية كاملة من البداية إلى النهاية."
-      },
-      "umrah": {
-        "name": "باقات العمرة",
-        "desc": "رحلات مقدسة ببساطة. باقات جوية وبرية متاحة مع دعم مرشد طوال الرحلة."
-      },
-      "desertSafari": {
-        "name": "سفاري الصحراء",
-        "desc": "تزلج على الكثبان، ركوب الجمال، وعشاء شواء تحت النجوم. تجربة دبي الحقيقية، نرتبها لك."
-      },
-      "hotelBooking": {
-        "name": "حجز الفنادق",
-        "desc": "من الإقامة الاقتصادية إلى الفخامة 5 نجوم, نحجز الغرفة المناسبة بالسعر المناسب لكل رحلة."
-      },
-      "documentTyping": {
-        "name": "طباعة المستندات",
-        "desc": "جميع نماذج الحكومة، مطبوعة ومقدّمة بشكل صحيح. بلا أخطاء ولا رفض."
-      }
-    },
-    "logoStrap": {
-      "title": "شركاؤنا الموثوقون",
-      "ariaLabel": "شعارات الشركاء وشركات الطيران"
-    },
-    "testimonials": {
-      "title": "ماذا يقول عملاؤنا",
-      "items": [
-        {
-          "quote": "جئت إلى ايه اند اتش بعد معاناة أسابيع مع أوراق تأشيرة العمل. رتبوا كل شيء خلال أيام. محترفون وصادقون ومتعاونون حقاً. أنصح بهم بشدة.",
-          "attribution": "طارق م.، باكستان"
+    "audience": {
+      "title": "Who This Is For",
+      "intro": "Serious operators from Asia, Europe, the Middle East, and Africa who are ready to build in Dubai the right way.",
+      "cards": {
+        "agencies": {
+          "title": "International Travel Agencies",
+          "desc": "Planning to enter Dubai or build UAE partnerships without setting up a full office immediately."
         },
-        {
-          "quote": "حجزوا لي تذكرة العودة إلى مانيلا وساعدوني في تجديد التأشيرة السياحية. بأسعار معقولة جداً، وشرحوا كل شيء بوضوح. لا أثق بأحد غيرهم في دبي الآن.",
-          "attribution": "ماريا ل.، الفلبين"
+        "visa": {
+          "title": "Visa Service Providers",
+          "desc": "Looking for licensed UAE partners for bulk processing, white-label models, or B2B visa collaborations."
         },
-        {
-          "quote": "الحمد لله، كانت رحلة العمرة مثالية. ايه اند اتش تولت الطيران والإقامة في مكة وكل الترتيبات. كان علينا فقط الحضور. خدمة نعمة حقاً.",
-          "attribution": "كريم ح.، بنغلاديش"
+        "operators": {
+          "title": "Tour Operators",
+          "desc": "Seeking reliable local suppliers, ground handlers, and package collaboration agreements."
         },
-        {
-          "quote": "احتجت مساعدة في الرخصة التجارية وتأسيس العمل. فريق ايه اند اتش يعرف كل خطوة في إجراءات دائرة التنمية الاقتصادية. وفّر عليّ أسابيع من الحيرة.",
-          "attribution": "بريا ر.، الهند"
+        "investors": {
+          "title": "Tourism Investors",
+          "desc": "Exploring acquisition, partnership, or expansion opportunities within the UAE travel sector."
+        },
+        "entrants": {
+          "title": "Entrepreneurs Entering Dubai",
+          "desc": "First-time UAE entrants who need end-to-end guidance from license to launch."
         }
-      ]
+      }
+    },
+    "process": {
+      "title": "How We Work",
+      "subtitle": "A deliberate process built around your business, not a template.",
+      "steps": {
+        "understand": {
+          "title": "Understand",
+          "desc": "We start by learning exactly what you're trying to build: your business model, your timeline, your existing relationships, and where the gaps are. No assumptions, no templates."
+        },
+        "identify": {
+          "title": "Identify",
+          "desc": "We map the right partners, structures, or entry routes based on your specific situation. Every recommendation is deliberate and relevant to the UAE travel and tourism landscape."
+        },
+        "introduce": {
+          "title": "Introduce",
+          "desc": "We make verified, direct introductions to partners, suppliers, banks, or government liaisons, backed by existing relationships and sector knowledge. Not cold referrals. Real connections."
+        },
+        "support": {
+          "title": "Support",
+          "desc": "If you want us involved through the execution phase, we stay on. If you prefer to take it from there, we step back. The level of involvement is entirely your call."
+        }
+      }
+    },
+    "legal": {
+      "title": "Transparency You Can Trust",
+      "body": "We operate as a licensed Commercial Broker LLC. Our primary role is to facilitate introductions and support negotiations between parties. All final agreements, contracts, and commercial decisions remain between the principals involved. We do not provide legal or regulated financial advice."
     },
     "cta": {
-      "title": "مستعد للسفر؟",
-      "subtitle": "أو تحتاج فقط إنجاز أوراقك في الإمارات؟ في كلتا الحالتين, نحن على بعد رسالة واحدة.",
-      "button": "راسلنا على واتساب الآن"
+      "title": "Enter the UAE Market with the Right People in Your Corner.",
+      "subtitle": "You don't need a local office on day one. You need the right introduction, the right structure, and someone who understands how business actually moves in Dubai. That's what we do.",
+      "button": "Start with a Discovery Call"
     }
   },
-  "tourism": {
+  "commercial": {
     "hero": {
-      "title": "العالم أقرب مما تظن.",
-      "subtitle": "تذاكر الطيران، المساعدة في التأشيرات، حجز الفنادق، باقات السياحة، سفاري الصحراء، الرحلات البحرية ورحلات العمرة, كلها من مكان واحد في دبي."
+      "title": "Commercial Brokerage & Market Entry Services",
+      "subtitle": "From first introduction to full market entry, we connect global travel businesses with the people, licenses, and partnerships that make Dubai work."
     },
-    "servicesTitle": "خدماتنا السياحية",
-    "destinationsTitle": "وجهات العطلات الشائعة",
+    "servicesTitle": "Our Commercial Services",
     "services": {
-      "airTicketing": {
-        "title": "تذاكر الطيران, محلية ودولية",
-        "shortCopy": "كل شركة طيران. كل وجهة. أفضل سعر متاح، تأكيد سريع.",
-        "description": "سواء كنت تطير لزيارة العائلة، أو في رحلة عمل، أو في عطلة طال انتظارها, نبحث في جميع شركات الطيران الكبرى لإيجاد التذكرة المناسبة بالسعر المناسب. بلا رسوم خفية ولا تعقيد. مقعدك مؤكد فقط.",
+      "businessMatching": {
+        "title": "Business Matching (Travel & Tourism)",
+        "cardHeadline": "Your Network, Extended.",
+        "cardCopy": "International travel agencies spend months trying to find the right UAE partner. We already know them. We connect you directly with ground handlers, hotel suppliers, desert safari operators, and local distributors who are actively looking for international collaborators. This isn't a directory. It's a curated introduction from someone who knows both sides of the table.",
+        "cardTag": "Ideal for agencies entering Dubai for the first time.",
+        "shortCopy": "Your Network, Extended.",
+        "description": "International travel agencies spend months trying to find the right UAE partner. We already know them. We connect you directly with ground handlers, hotel suppliers, desert safari operators, and local distributors who are actively looking for international collaborators. Every introduction is deliberate, pre-qualified, and built around commercial fit.",
+        "idealFor": "Agencies entering Dubai for the first time.",
         "includes": [
-          "جميع شركات الطيران الدولية, الإمارات، الاتحاد، فلاي دبي، العربية للطيران، القطرية، التركية وغيرها",
-          "مسارات محلية عبر جنوب آسيا وجنوب شرق آسيا والخليج",
-          "حجوزات جماعية للعائلات والفرق والسفر المؤسسي",
-          "إصدار تذاكر عاجل في نفس اليوم متاح",
-          "إرسال التذكرة الإلكترونية كاملة عبر واتساب فوراً"
+          "Direct introductions to licensed UAE travel partners",
+          "Hotel, transport, and desert safari supplier connections",
+          "Foreign visa agent to UAE entity matching",
+          "B2B meetings with active tourism sector operators",
+          "Partner pre-qualification by license, capacity, and fit"
         ],
-        "price": "أسعار تنافسية على جميع المسارات",
-        "cta": "احجز تذكرتي",
-        "whatsappMessage": "مرحباً، أحتاج مساعدة في حجز تذكرة طيران."
+        "price": "Introduction packages on consultation",
+        "cta": "Request a Partner Match",
+        "whatsappMessage": "Hi, I am looking for UAE business matching in the travel and tourism sector."
       },
-      "visitWorkVisa": {
-        "title": "تأشيرة زيارة الإمارات وتأشيرة العمل",
-        "shortCopy": "تريد إحضار العائلة إلى دبي؟ توظف موظفين؟ نتولى عملية التأشيرة كاملة بشكل صحيح وفي الوقت المحدد.",
-        "description": "الحصول على تأشيرة الإمارات من المرة الأولى أمر مهم. سواء كنت تدعو أحد أفراد العائلة للزيارة، أو تتقدم لتصريح عمل، أو ترعى شخصاً للانضمام إلى أسرتك, فريقنا يعرف المستندات المطلوبة بالضبط وأسرع مسار للمعالجة.",
+      "partnershipSetup": {
+        "title": "Travel Industry Partnership Setup",
+        "cardHeadline": "Build Local Presence Without a Local Office.",
+        "cardCopy": "From UAE ground handling agreements to tour package collaborations and affiliate deals with UAE-based agencies, we structure the partnership before you ever board a flight. We handle the B2B contract framework so that when you arrive, you're arriving with something already in place, not starting from scratch.",
+        "cardTag": "Ground handling · Tour collaboration · Affiliate setup",
+        "shortCopy": "Build Local Presence Without a Local Office.",
+        "description": "From UAE ground handling agreements to tour package collaborations and affiliate deals with UAE-based agencies, we structure the partnership before you board a flight. We handle the B2B contract framework so you arrive with something already in place.",
+        "idealFor": "Operators who want UAE reach without full local overhead.",
         "includes": [
-          "تأشيرات سياحية/زيارة الإمارات 30 و60 يوماً",
-          "خيارات دخول مفرد ومتعدد",
-          "طلبات تصريح العمل",
-          "متابعة حالة التأشيرة",
-          "متابعة الرفض وإعادة التقديم",
-          "معالجة عاجلة متاحة"
+          "UAE ground handling partnership introductions",
+          "Tour package collaboration agreement support",
+          "Affiliate partnership setup with licensed agencies",
+          "B2B contract structuring guidance",
+          "Partner vetting and commercial fit assessment"
         ],
-        "price": "المساعدة من 350 درهماً",
-        "cta": "قدّم طلب تأشيرتي",
-        "whatsappMessage": "مرحباً، أحتاج مساعدة في تأشيرة زيارة أو عمل في الإمارات."
+        "price": "Structured per partnership scope",
+        "cta": "Discuss Partnership Options",
+        "whatsappMessage": "Hi, I want to set up a travel industry partnership in the UAE."
       },
-      "hotelBooking": {
-        "title": "حجز الفنادق, من الاقتصادي إلى الفخامة 5 نجوم",
-        "shortCopy": "الغرفة المناسبة تغيّر كل شيء. نحجز فنادق حول العالم, لكل ميزانية ولكل رحلة.",
-        "description": "الفندق الجيد أكثر من مكان للنوم, إنه حيث تبدأ رحلتك حقاً. نتعاون مع مئات الفنادق في الإمارات وعالمياً لإيجاد أفضل قيمة تناسب أسلوبك وميزانيتك وبرنامج رحلتك.",
+      "marketEntryStrategy": {
+        "title": "UAE Market Entry Strategy",
+        "cardHeadline": "A Clear Path Into One of the World's Most Active Tourism Markets.",
+        "cardCopy": "Dubai is not just a destination. It's a business opportunity that rewards those who enter correctly. We guide you through every decision point: Free Zone versus Mainland, the right tourism license category, which business activity fits your model, and a step-by-step entry roadmap built around your timeline and budget. No guesswork, no expensive surprises.",
+        "cardTag": "Free Zone · Mainland · Tourism License Guidance",
+        "shortCopy": "A Clear Path Into One of the World's Most Active Tourism Markets.",
+        "description": "Dubai rewards those who enter correctly. We guide you through Free Zone versus Mainland, tourism license categories, business activity selection, and a step-by-step entry roadmap built around your timeline and budget.",
+        "idealFor": "Travel businesses planning their first UAE license or expansion.",
         "includes": [
-          "فنادق الإمارات (دبي، أبوظبي، الشارقة، رأس الخيمة)",
-          "فنادق دولية عبر آسيا وأوروبا وأفريقيا وما بعدها",
-          "حجوزات فنادق جماعية للعائلات والوفود المؤسسية",
-          "باقات شهر العسل والذكرى السنوية",
-          "تأكيد فوري عبر واتساب"
+          "Free Zone vs Mainland guidance for tourism licenses",
+          "Travel agency license consultation",
+          "Business activity selection: Tour Operator, Travel Agent, Visa Services",
+          "Step-by-step UAE market entry roadmap",
+          "Regulatory overview tailored to your business model"
         ],
-        "price": "غرف من 150 درهماً/الليلة",
-        "cta": "احجز فندقي",
-        "whatsappMessage": "مرحباً، أحتاج مساعدة في حجز فندق."
-      },
-      "holidayPackages": {
-        "title": "باقات العطلات, مصممة لكل مسافر",
-        "shortCopy": "عطلات مصممة يدوياً إلى أكثر الوجهات إثارة في العالم. شاملة، بلا توتر، لا تُنسى.",
-        "description": "العطلة الحقيقية لا يجب أن تتطلب أسابيع من التخطيط. نجهّز باقات سفر كاملة, طيران، فنادق، تنقلات، وجولات مختارة, لأشهر الوجهات من دبي.",
-        "includes": [
-          "رحلات ذهاب وإياب من دبي",
-          "إقامة فندقية",
-          "تنقلات المطار",
-          "جولات وتجارب مختارة",
-          "إضافات قابلة للتخصيص"
-        ],
-        "price": "باقات من 999 درهماً للشخص",
-        "cta": "استفسر عن الباقات",
-        "whatsappMessage": "مرحباً، أنا مهتم بباقة عطلة.",
-        "destinations": {
-          "thailand": {
-            "title": "تايلاند",
-            "copy": "صخب بانكوك، معابد تشيانغ ماي، شواطئ بوكيت, تايلاند تقدم شيئاً لكل نوع من المسافرين. باقاتنا لتايلاند تبدأ من دبي وتشمل رحلات ذهاب وإياب، إقامة فندقية مركزية، وتنقلات المطار.",
-            "highlights": "القصر الكبير بانكوك | جزر في في | الأسواق العائمة | تجربة المواي تاي",
-            "from": "من 1,499 درهماً للشخص | 5 ليالٍ / 6 أيام",
-            "cta": "احجز باقة تايلاند",
-            "whatsappMessage": "مرحباً، أنا مهتم بباقة عطلة إلى تايلاند."
-          },
-          "malaysia": {
-            "title": "ماليزيا",
-            "copy": "أفق كوالالمبور، شواطئ لنكاوي الرملية البيضاء، طعام الشارع الأسطوري في بينانغ, ماليزيا من أكثر وجهات جنوب شرق آسيا ثراءً.",
-            "highlights": "برجا بتروناس التوأم | كهوف باتو | جزيرة لنكاوي | مسار تراث بينانغ",
-            "from": "من 1,299 درهماً للشخص | 5 ليالٍ / 6 أيام",
-            "cta": "احجز باقة ماليزيا",
-            "whatsappMessage": "مرحباً، أنا مهتم بباقة عطلة إلى ماليزيا."
-          },
-          "singapore": {
-            "title": "سنغافورة",
-            "copy": "مدينة تمزج العمارة المستقبلية والحدائق الخضراء وبعض أجود المأكولات في آسيا. مثالية للعائلات والأزواج والمسافرين المنفردين.",
-            "highlights": "مارينا باي ساندز | حدائق الخليج | يونيفرسال ستوديوز | تجربة مراكز الطعام",
-            "from": "من 1,799 درهماً للشخص | 4 ليالٍ / 5 أيام",
-            "cta": "احجز باقة سنغافورة",
-            "whatsappMessage": "مرحباً، أنا مهتم بباقة عطلة إلى سنغافورة."
-          },
-          "azerbaijan": {
-            "title": "أذربيجان (باكو)",
-            "copy": "حيث تلتقي معابد النار القديمة بالعمارة فائقة الحداثة, باكو لا تشبه أي مكان آخر على الأرض. امشِ في المدينة القديمة الصباح وقف أمام أبراج اللهب ليلاً.",
-            "highlights": "أبراج اللهب | المدينة القديمة المحصنة (اليونسكو) | فن الصخور في غوبوستان | براكين الطين | معبد النار أتشغاه",
-            "from": "من 999 درهماً للشخص | 4 ليالٍ / 5 أيام",
-            "cta": "احجز باقة أذربيجان",
-            "whatsappMessage": "مرحباً، أنا مهتم بباقة عطلة إلى أذربيجان."
-          },
-          "vietnam": {
-            "title": "فيتنام",
-            "copy": "من شوارع هوي آن المضاءة بالفوانيس إلى طاقة مدينة هو تشي منه الكهربائية ومياه خليج ها لونغ الساحرة, فيتنام تكافئ كل نوع من المسافرين.",
-            "highlights": "رحلة خليج ها لونغ | بلدة هوي آن القديمة | مدينة هو الإمبراطورية | دلتا الميكونغ",
-            "from": "من 1,399 درهماً للشخص | 6 ليالٍ / 7 أيام",
-            "cta": "احجز باقة فيتنام",
-            "whatsappMessage": "مرحباً، أنا مهتم بباقة عطلة إلى فيتنام."
-          },
-          "myanmar": {
-            "title": "ميانمار",
-            "copy": "وجهة لم تُمسّ بعد بالسياحة الجماعية، ميانمار تقدم باغودات بوذية عند الشروق وممالك قديمة وجمال بحيرة إنلي الهادئ.",
-            "highlights": "باغودا شويداغون | شروق معابد باغان | جولة قوارب بحيرة إنلي | تل ماندالاي",
-            "from": "من 1,599 درهماً للشخص | 6 ليالٍ / 7 أيام",
-            "cta": "احجز باقة ميانمار",
-            "whatsappMessage": "مرحباً، أنا مهتم بباقة عطلة إلى ميانمار."
-          },
-          "europe": {
-            "title": "باقات جولات أوروبا",
-            "copy": "باريس، روما، إسطنبول، برشلونة، أمستردام, أوروبا قائمة الأمنيات التي لا تُمل. نرتب طلبات تأشيرة شنغن السياحية مع باقاتك الكاملة.",
-            "highlights": "برج إيفل باريس | الكولوسيوم روما | مضيق إسطنبول | كنيسة ساغرادا فاميليا برشلونة",
-            "from": "من 3,499 درهماً للشخص | 7 ليالٍ / 8 أيام (يشمل المساعدة في تأشيرة شنغن)",
-            "cta": "استفسر عن باقات أوروبا",
-            "whatsappMessage": "مرحباً، أنا مهتم بباقة جولة أوروبية."
-          }
-        }
-      },
-      "cruiseTours": {
-        "title": "جولات الرحلات البحرية, أبحر العالم بأناقة",
-        "shortCopy": "فخامة على الماء المفتوح. نرتب باقات الرحلات البحرية من دبي والموانئ الدولية حول العالم.",
-        "description": "الرحلة البحرية تختلف عن أي عطلة أخرى, تستيقظ كل يوم في مدينة جديدة وفندقك يطفو تحت قدميك. نحجز باقات رحلات بحرية عبر الخليج العربي والمتوسط وجنوب شرق آسيا وما بعدها.",
-        "includes": [
-          "دبي إلى عُمان ومسقط (3–5 ليالٍ)",
-          "رحلة المتوسط: روما، برشلونة، دوبروفنيك، سانتوريني (7–14 ليلة)",
-          "رحلة جنوب شرق آسيا: سنغافورة، بينانغ، لنكاوي، بوكيت (7–10 ليالٍ)",
-          "حجز تذاكر الرحلات البحرية (جميع الخطوط الكبرى)",
-          "إقامة فندقية وتنقلات قبل وبعد الرحلة"
-        ],
-        "price": "رحلات الخليج من 599 درهماً للشخص",
-        "cta": "استفسر عن باقات الرحلات البحرية",
-        "whatsappMessage": "مرحباً، أنا مهتم بباقة رحلة بحرية."
-      },
-      "umrahPackages": {
-        "title": "باقات العمرة, جواً وبراً",
-        "shortCopy": "رحلة مقدسة تُدار بالعناية التي تستحقها. باقات جوية وبرية لجميع الميزانيات.",
-        "description": "أداء العمرة من أهم الرحلات التي يمكن للمسلم القيام بها. في ايه اند اتش، نتعامل مع كل حجز عمرة بالاحترام الذي يستحقه, نرتب سفرك وإقامتك ولوجستياتك حتى تركز كلياً على عبادتك.",
-        "includes": [
-          "رحلات ذهاب وإياب دبي ↔ جدة أو المدينة",
-          "فندق 3 أو 4 أو 5 نجوم قرب الحرم",
-          "تنقلات المطار والحرم",
-          "زيارات في مكة والمدينة",
-          "خيارات جماعية أو خاصة",
-          "باقات برية بسفر مريح بالحافلة"
-        ],
-        "price": "من 1,200 درهماً للشخص (براً) | من 2,500 درهماً للشخص (جواً، 3 نجوم)",
-        "cta": "احجز رحلة عمرتي",
-        "whatsappMessage": "مرحباً، أنا مهتم بباقة عمرة."
-      },
-      "desertSafari": {
-        "title": "سفاري صحراء دبي, التجربة العربية الحقيقية",
-        "shortCopy": "تزلج على الكثبان، ركوب الجمال، الحناء، شواء، وسماء مليئة بالنجوم. تجربة دبي التي لن تنساها.",
-        "description": "لا زيارة لدبي تكتمل دون الخروج إلى الصحراء. باقات سفاري الصحراء تأخذك إلى الكثبان الذهبية الشاسعة مع تزلج مثير بسيارات لاند كروزر 4×4، ركوب الجمال، التزلج على الرمال، الحناء، وعشاء شواء مذهل تحت السماء المفتوحة.",
-        "includes": [
-          "استلام وتوصيل من فندقك في دبي",
-          "تزلج على الكثبان بسيارة 4×4 مع سائق محترف",
-          "ركوب الجمال والتزلج على الرمال",
-          "تصوير بالزي العربي التقليدي والحناء",
-          "عرض رقص شرقي وعرض التنورة الحية",
-          "بوفيه عشاء شواء (خيارات نباتية متاحة)"
-        ],
-        "price": "سفاري مسائي من 150 درهماً للشخص | سفاري صباحي من 120 درهماً للشخص",
-        "cta": "احجز سفاري الصحراء",
-        "whatsappMessage": "مرحباً، أريد حجز سفاري صحراء في دبي."
-      },
-      "horseRiding": {
-        "title": "ركوب الخيل في دبي",
-        "shortCopy": "اركب عبر مسارات الصحراء أو شاطئ البحر. تجربة دبي فريدة لجميع المستويات.",
-        "description": "ثقافة الفروسية في دبي عميقة, والركوب عبر الصحراء أو على الساحل من أكثر تجارب المدينة تذكراً. نرتب جلسات في اسطبلات دبي المرخصة، مناسبة للمبتدئين والخيالين ذوي الخبرة.",
-        "includes": [
-          "نقل من وإلى فندقك في دبي",
-          "جلسات ركوب 30 أو 60 أو 90 دقيقة",
-          "مدرب ركوب مؤهل",
-          "خوذة ومعدات السلامة مقدّمة",
-          "خيارات مسار صحراوي أو شاطئي"
-        ],
-        "price": "من 200 درهماً للشخص (جلسة 30 دقيقة)",
-        "cta": "احجز ركوب الخيل",
-        "whatsappMessage": "مرحباً، أود حجز تجربة ركوب خيل في دبي."
-      },
-      "travelInsurance": {
-        "title": "تأمين السفر",
-        "shortCopy": "سافر بثقة. نرتب تأمين سفر شامل لكل رحلة.",
-        "description": "نرتب تأمين السفر لجميع باقات ايه اند اتش السياحية وكخدمة مستقلة. التغطية تشمل الطوارئ الطبية وإلغاء الرحلة وفقدان الأمتعة وتأخير الطيران.",
-        "includes": [
-          "علاج طبي طارئ في الخارج",
-          "إخلاء طبي",
-          "إلغاء الرحلة واختصارها",
-          "تعويض الأمتعة المفقودة أو المتأخرة",
-          "خط مساعدة طوارئ على مدار الساعة"
-        ],
-        "price": "من 45 درهماً",
-        "cta": "أضف تأمين السفر",
-        "whatsappMessage": "مرحباً، أحتاج تأمين سفر لرحلتي."
-      },
-      "airportPickup": {
-        "title": "تنقلات المطار دبي",
-        "shortCopy": "تهبط في دبي ويستقبلك شخص يحمل لوحة باسمك. سيارات نظيفة، سائقون منضبطون، أسعار ثابتة.",
-        "description": "خدمة التنقل من المطار تضمن استقبالك في الوقت المحدد باحترافية ونقلك مباشرة إلى وجهتك في دبي.",
-        "includes": [
-          "استقبال وترحيب داخل المطار",
-          "استقبال بلوحة الاسم",
-          "مركبات خاصة نظيفة ومكيفة",
-          "خيارات سيدان ودفع رباعي وفان (1 إلى 14 راكباً)",
-          "متابعة الرحلة في الوقت الفعلي"
-        ],
-        "price": "من 60 درهماً (سيدان، اتجاه واحد)",
-        "cta": "احجز التنقل من المطار",
-        "whatsappMessage": "مرحباً، أحتاج تنقلاً من المطار في دبي."
-      }
-    }
-  },
-  "admin": {
-    "hero": {
-      "title": "بيروقراطية الإمارات. نتولاها.",
-      "subtitle": "من تأشيرات العمل إلى الرخص التجارية، من الهوية الإماراتية إلى طباعة المستندات, فريق العلاقات الحكومية لدينا يتولى كل متطلب إداري حتى تركز على العيش والعمل في دبي."
-    },
-    "servicesTitle": "خدمات الإدارة والتأشيرات",
-    "services": {
-      "employmentVisa": {
-        "title": "تأشيرة العمل في الإمارات, سنتان",
-        "shortCopy": "اعمل قانونياً في دبي. نعالج تأشيرات العمل لمدة سنتين لجميع الجنسيات من البداية إلى النهاية.",
-        "description": "الحصول على تأشيرة العمل بشكل صحيح هو أساس حياتك في الإمارات. فريقنا يتولى كل خطوة, من تصريح الدخول إلى الفحص الطبي إلى الهوية الإماراتية, بسرعة ودقة وشفافية كاملة في التكاليف.",
-        "includes": [
-          "طلب تصريح العمل (وزارة الموارد البشرية)",
-          "ختم تصريح الدخول وتغيير الحالة",
-          "تنسيق الفحص الطبي للياقة",
-          "بصمات الهوية الإماراتية",
-          "تصديق عقد العمل وختم التأشيرة"
-        ],
-        "price": "المعالجة خلال 2–3 أسابيع | خدمة سريعة متاحة",
-        "cta": "ابدأ تأشيرة عملي",
-        "whatsappMessage": "مرحباً، أحتاج مساعدة في تأشيرة عمل لمدة سنتين في الإمارات."
-      },
-      "familyVisa": {
-        "title": "تأشيرة إقامة العائلة, الإمارات",
-        "shortCopy": "أحضر عائلتك إلى دبي. نعالج تأشيرات إقامة العائلة لمدة سنتين للزوج والأبناء والوالدين.",
-        "description": "عائلتك تنتمي معك. ندير طلب الكفالة كاملاً, نضمن استيفاء حد الراتب الصحيح والمستندات والإجراءات الطبية بشكل صحيح.",
-        "includes": [
-          "كفالة الزوج والأبناء",
-          "طلب تصريح الدخول",
-          "تنسيق الفحص الطبي للياقة",
-          "الهوية الإماراتية لعضو العائلة المكفول",
-          "ختم التأشيرة وتجديدها"
-        ],
-        "price": "من 2,800 درهماً",
-        "cta": "اكفل عائلتي",
-        "whatsappMessage": "مرحباً، أريد إحضار عائلتي إلى دبي بتأشيرة عائلية."
-      },
-      "touristVisa": {
-        "title": "التأشيرة السياحية للإمارات, 30 و60 يوماً",
-        "shortCopy": "زر دبي بتأشيرة سياحية صحيحة ومعالجة بشكل سليم. دخول مفرد ومتعدد متاح.",
-        "description": "نعالج التأشيرات السياحية للإمارات لجميع الجنسيات، بخيارات 30 و60 يوماً. تُقدّم جميع المستندات بشكل صحيح من المرة الأولى، لتجنب تأخيرات الرفض المكلفة.",
-        "includes": [
-          "تأشيرة سياحية دخول مفرد 30 و60 يوماً",
-          "تأشيرة سياحية دخول متعدد",
-          "المساعدة في التأشيرة عند الوصول",
-          "تسوية غرامات تجاوز المدة"
-        ],
-        "price": "من 350 درهماً | المعالجة 3–5 أيام عمل",
-        "cta": "قدّم طلب التأشيرة السياحية",
-        "whatsappMessage": "مرحباً، أحتاج تأشيرة سياحية للإمارات."
-      },
-      "schengenVisa": {
-        "title": "تأشيرة شنغن وتأشيرة أوروبا السياحية",
-        "shortCopy": "تحلم بأوروبا؟ نتولى طلب تأشيرة شنغن مع دعم كامل في إعداد المستندات.",
-        "description": "تأشيرة شنغن تفتح 27 دولة أوروبية بطلب واحد. بدعمنا، ستقدم طلباً كاملاً ومُعدّاً جيداً يمنحك أقوى فرصة للموافقة.",
-        "includes": [
-          "قائمة مستندات مخصصة لجنسيتك",
-          "صياغة خطاب التغطية",
-          "برنامج السفر وتأكيد حجز الفندق",
-          "حجز موعد VFS",
-          "مراجعة الطلب قبل التقديم"
-        ],
-        "price": "المساعدة من 500 درهماً",
-        "cta": "قدّم طلب تأشيرة شنغن",
-        "whatsappMessage": "مرحباً، أحتاج مساعدة في طلب تأشيرة شنغن."
-      },
-      "tasheel": {
-        "title": "خدمات تسهيل",
-        "shortCopy": "خدمات وزارة الموارد البشرية, تُعالج بشكل صحيح وفي الوقت المحدد.",
-        "description": "تسهيل هو مركز خدمات وزارة الموارد البشرية, القناة الرسمية للخدمات الحكومية المتعلقة بالعمل. فريقنا يتولى جميع متطلبات تسهيل لأصحاب العمل والموظفين.",
-        "includes": [
-          "تسجيل عقد العمل وتعديله",
-          "إصدار تصريح العمل وتجديده",
-          "خدمات بطاقة العمل",
-          "تصديق شهادة الراتب",
-          "تسوية غرامات وزارة الموارد البشرية"
-        ],
-        "price": "رسوم الخدمة من 50 درهماً",
-        "cta": "احجز خدمة تسهيل",
-        "whatsappMessage": "مرحباً، أحتاج مساعدة في خدمات تسهيل."
-      },
-      "amer": {
-        "title": "خدمات عامر, الهيئة الاتحادية للهوية والإقامة",
-        "shortCopy": "خدمات الهجرة تُعالج بسلاسة. تغيير الحالة، حظر الدخول، والمزيد.",
-        "description": "مراكز عامر هي القناة الرسمية للهيئة الاتحادية للهوية والإقامة. نعالج جميع متطلبات عامر للأفراد والعائلات والشركات.",
-        "includes": [
-          "تغيير حالة التأشيرة",
-          "طلبات تصريح الدخول",
-          "التحقق من حظر الدخول ورفعه",
-          "دفع وتسوية غرامات تجاوز المدة",
-          "إلغاء التأشيرة ومعالجة تأشيرة مقيم دول مجلس التعاون"
-        ],
-        "price": "رسوم الخدمة من 75 درهماً",
-        "cta": "احجز خدمة عامر",
-        "whatsappMessage": "مرحباً، أحتاج مساعدة في خدمات عامر."
-      },
-      "emiratesId": {
-        "title": "الهوية الإماراتية والفحص الطبي للياقة",
-        "shortCopy": "تسجيل الهوية الإماراتية وتجديدها والفحوصات الطبية للياقة, منسقة ومكتملة.",
-        "description": "كل مقيم في الإمارات يجب أن يحمل هوية إماراتية سارية. نتولى العملية كاملة، بما في ذلك حجز الفحص الطبي للياقة وتقديم طلبك عبر القنوات الصحيحة.",
-        "includes": [
-          "طلب هوية إماراتية جديدة وتجديدها",
-          "حجز الفحص الطبي للياقة (مراكز معتمدة من هيئة الصحة بدبي)",
-          "تقديم التقرير الطبي للهجرة",
-          "متابعة حالة الهوية الإماراتية واستلامها"
-        ],
-        "price": "من 370 درهماً",
-        "cta": "احصل على هويتي الإماراتية",
-        "whatsappMessage": "مرحباً، أحتاج مساعدة في الهوية الإماراتية أو الفحص الطبي للياقة."
-      },
-      "ded": {
-        "title": "خدمات دائرة التنمية الاقتصادية",
-        "shortCopy": "طلبات الرخصة التجارية وتجديدها وخدمات الدائرة الاقتصادية, يتولاها فريق العلاقات الحكومية.",
-        "description": "دائرة الاقتصاد والسياحة في دبي تنظم جميع أنشطة الترخيص التجاري. فريقنا يضمن بقاء عملك متوافقاً مع الأنظمة.",
-        "includes": [
-          "طلب رخصة تجارية جديدة",
-          "تجديد الرخصة التجارية وتعديلها",
-          "الموافقة المبدئية والموافقات الخارجية",
-          "اشتراك القناة الإلكترونية"
-        ],
-        "price": "الرسوم تختلف حسب الخدمة",
-        "cta": "تولّ خدمات دائرة التنمية الاقتصادية",
-        "whatsappMessage": "مرحباً، أحتاج مساعدة في خدمات دائرة التنمية الاقتصادية أو الرخصة التجارية."
+        "price": "Strategy sessions from consultation",
+        "cta": "Book a Market Entry Review",
+        "whatsappMessage": "Hi, I need UAE market entry strategy advice for my travel business."
       },
       "businessSetup": {
-        "title": "تأسيس الأعمال في دبي",
-        "shortCopy": "أطلق عملك في دبي, البر الرئيسي أو المنطقة الحرة. نرشدك من التسجيل إلى التشغيل.",
-        "description": "نساعد رواد الأعمال والمستقلين والشركات على تأسيس حضورهم في دبي بنوع الرخصة والهيكل والموافقات الصحيحة من اليوم الأول.",
+        "title": "Business Setup Support",
+        "cardHeadline": "Company Formation, Done Right the First Time.",
+        "cardCopy": "From trade license processing to flexi-desk office solutions, bank account introductions, and visa quota setup, we handle the administrative layer so you can focus on your business. Whether you're setting up Mainland or inside a Free Zone, we coordinate every step with the relevant authorities and keep you informed at each stage.",
+        "cardTag": "For foreign travel entrepreneurs and agency owners.",
+        "shortCopy": "Company Formation, Done Right the First Time.",
+        "description": "From trade license processing to flexi-desk solutions, bank introductions, and visa quota setup, we handle the administrative layer so you can focus on your business. Mainland or Free Zone, we coordinate every step and keep you informed.",
+        "idealFor": "Foreign travel entrepreneurs and agency owners.",
         "includes": [
-          "تأسيس في البر الرئيسي لدبي والمناطق الحرة",
-          "حجز الاسم التجاري وطلب الرخصة",
-          "صياغة عقد التأسيس",
-          "ترتيب مساحة مكتبية / مكتب مرن",
-          "إرشاد فتح الحساب البنكي وإعداد حصة التأشيرات"
+          "Company formation: Mainland and Free Zone",
+          "Trade license processing and activity approval",
+          "Office and flexi-desk solution coordination",
+          "Business bank account introduction",
+          "Visa quota and immigration setup support"
         ],
-        "price": "باقات من 8,999 درهماً",
-        "cta": "ابدأ عملي",
-        "whatsappMessage": "مرحباً، أريد تأسيس عمل في دبي."
+        "price": "Setup packages quoted per structure",
+        "cta": "Start My UAE Setup",
+        "whatsappMessage": "Hi, I want tourism-focused business setup support in Dubai."
       },
-      "proServices": {
-        "title": "خدمات العلاقات الحكومية, إنجاز المستندات الكامل",
-        "shortCopy": "الوزارات والتصديقات وإنجاز المستندات, يتولاها فريق العلاقات الحكومية ذو الخبرة.",
-        "description": "فريقنا يزور الوزارات والمحاكم والدوائر الحكومية المطلوبة نيابة عنك, يوفر عليك أيام الانتظار والتنقل في إجراءات معقدة.",
+      "bankingIntroductions": {
+        "title": "Banking & Financial Introductions",
+        "cardHeadline": "Open for Business, Financially.",
+        "cardCopy": "Getting a UAE business bank account as a foreign-owned company is one of the most frustrating steps in any market entry. We've built relationships with banking officers who understand the travel and tourism sector. We also connect you with payment gateway providers suited for agency transactions and international remittances, so your financial infrastructure is ready before your first client books.",
+        "cardTag": "Business banking · Payment gateways · Corporate introductions",
+        "shortCopy": "Open for Business, Financially.",
+        "description": "We've built relationships with banking officers who understand travel and tourism. We connect you with corporate banking contacts and payment gateway providers suited for agency transactions and international remittances.",
+        "idealFor": "Newly licensed travel and tourism companies needing financial infrastructure.",
         "includes": [
-          "جميع زيارات الوزارات الحكومية",
-          "تصديق المستندات (وزارة الخارجية، السفارات)",
-          "تصديق الشهادات (تعليمية، زواج، ميلاد)",
-          "شهادة حسن السيرة وطلبات عدم الممانعة"
+          "Business bank account opening assistance",
+          "Payment gateway solutions for travel agencies",
+          "International transaction support guidance",
+          "Corporate banking introductions with relevant institutions",
+          "Documentation preparation for bank compliance"
         ],
-        "price": "من 150 درهماً لكل معاملة",
-        "cta": "احجز خدمات العلاقات الحكومية",
-        "whatsappMessage": "مرحباً، أحتاج خدمات علاقات حكومية أو إنجاز مستندات."
+        "price": "Advisory fees apply per case",
+        "cta": "Arrange a Banking Introduction",
+        "whatsappMessage": "Hi, I need banking and payment support for my UAE travel business."
       },
-      "documentTyping": {
-        "title": "طباعة المستندات, جميع نماذج الحكومة",
-        "shortCopy": "كل نموذج حكومي في الإمارات، مطبوع بشكل صحيح بالعربية والإنجليزية. بلا أخطاء. بلا رفض.",
-        "description": "خطأ طباعة واحد في نموذج حكومي إماراتي قد يسبب تأخيراً أو غرامة أو رفضاً. خدمة طباعة المستندات لدينا تضمن إكمال كل نموذج بشكل صحيح.",
+      "dealStructuring": {
+        "title": "Negotiation & Deal Structuring",
+        "cardHeadline": "We Negotiate. You Close.",
+        "cardCopy": "We don't just introduce parties and disappear. If you need us in the room, or on the call, during commercial negotiations, we're there. We help structure pricing models, commission frameworks, and B2B agreements that protect your interests and create long-term value. Our involvement is flexible: we can lead, support, or simply coordinate depending on what the deal requires.",
+        "cardTag": "Optional full support or introduction-only model available.",
+        "shortCopy": "We Negotiate. You Close.",
+        "description": "If you need us during commercial negotiations, we're there. We structure pricing models, commission frameworks, and B2B agreements that protect your interests. We can lead, support, or coordinate depending on what the deal requires.",
+        "idealFor": "Businesses ready to formalise a UAE partnership or supplier agreement.",
         "includes": [
-          "نماذج طلبات التأشيرة وعقود العمل",
-          "عقود الإيجار (إيجاري) والتوكيلات",
-          "خطابات الأعمال وخطابات عدم الممانعة والإفادات",
-          "عقود التأسيس / الشراكة ومستندات المحكمة"
+          "Partnership negotiation support",
+          "B2B agreement structuring",
+          "Pricing and commission model guidance",
+          "Contract coordination between parties",
+          "Flexible full support or introduction-only engagement"
         ],
-        "price": "من 25 درهماً للصفحة",
-        "cta": "اطبع مستنداتي",
-        "whatsappMessage": "مرحباً، أحتاج خدمة طباعة مستندات."
+        "price": "Engagement scoped per deal",
+        "cta": "Structure My Partnership",
+        "whatsappMessage": "Hi, I need help structuring a B2B travel partnership in the UAE."
       },
-      "translation": {
-        "title": "خدمات الترجمة, قانونية وعامة",
-        "shortCopy": "ترجمات عربية ↔ إنجليزية معتمدة وترجمة مستندات عامة بعدة لغات.",
-        "description": "كثير من إجراءات الإمارات تتطلب مستندات مترجمة رسمياً. نقدم ترجمات قانونية معتمدة مقبولة من محاكم الإمارات والحكومة، وترجمات عامة للمستندات الشخصية.",
+      "visaCollaboration": {
+        "title": "Visa Business Collaboration",
+        "cardHeadline": "White-Label Visa Services, Backed by Licensed UAE Partners.",
+        "cardCopy": "If your business processes visas for UAE-bound travelers, we can connect you with licensed UAE entities for bulk processing partnerships and white-label models. This means your brand, your client relationships, powered by fully compliant UAE infrastructure on the back end. A structure used by some of the most active visa agencies operating in the Gulf corridor.",
+        "cardTag": "Visa agents · Foreign operators · Bulk processing",
+        "shortCopy": "White-Label Visa Services, Backed by Licensed UAE Partners.",
+        "description": "We connect you with licensed UAE entities for bulk processing partnerships and white-label models. Your brand, your client relationships, powered by fully compliant UAE infrastructure on the back end.",
+        "idealFor": "Visa agents and foreign operators seeking bulk processing partnerships.",
         "includes": [
-          "شهادات الميلاد والزواج والطلاق",
-          "الشهادات التعليمية وعقود العمل",
-          "عربي ↔ إنجليزي | أردو | هندي | تاغالوغ | بنغالي | ملايالام",
-          "ترجمات معتمدة مقبولة من سلطات الإمارات"
+          "Connecting foreign agents with licensed UAE visa providers",
+          "Bulk visa processing partnership introductions",
+          "White-label visa service model guidance",
+          "Commercial terms framework for agent-to-provider deals",
+          "Compliance and licensing fit review"
         ],
-        "price": "من 40 درهماً للصفحة",
-        "cta": "اطلب الترجمة",
-        "whatsappMessage": "مرحباً، أحتاج ترجمة مستند."
+        "price": "Quoted based on volume and model",
+        "cta": "Explore Visa Partnerships",
+        "whatsappMessage": "Hi, I am looking for UAE visa business collaboration support."
       },
-      "ejari": {
-        "title": "تسجيل إيجاري وتجديده",
-        "shortCopy": "تسجيل عقد إيجار إيجاري, مطلوب لتأشيرات الإقامة والهوية الإماراتية وربط المرافق.",
-        "description": "إيجاري إلزامي لكل من يستأجر في دبي. بدونه لا يمكنك معالجة تأشيرة الإقامة أو الهوية الإماراتية أو ربط مرافق ديوا. نسجّل إيجاريك بسرعة وبشكل صحيح.",
+      "corporatePro": {
+        "title": "Corporate & PRO Services",
+        "cardHeadline": "Government. Documents. Done.",
+        "cardCopy": "DED approvals, immigration filings, MOHRE registrations, document clearing, trade license amendments. The administrative machinery of doing business in the UAE is extensive. Our PRO team navigates it on your behalf, liaising directly with government departments and ensuring your paperwork moves without delay or error.",
+        "cardTag": "Advanced tier, available as standalone or bundled.",
+        "shortCopy": "Government. Documents. Done.",
+        "description": "DED approvals, immigration filings, MOHRE registrations, document clearing, trade license amendments. Our PRO team navigates the UAE administrative machinery on your behalf.",
+        "idealFor": "Licensed travel businesses needing ongoing government liaison.",
         "includes": [
-          "تسجيل إيجاري جديد",
-          "تجديد إيجاري",
-          "إلغاء إيجاري عند إخلاء العقار"
+          "Government approvals: DED, Immigration, MOHRE",
+          "Document clearing and official submissions",
+          "Trade license amendments and activity updates",
+          "Legal documentation support and coordination",
+          "PRO representation for established entities"
         ],
-        "price": "من 220 درهماً | في نفس اليوم في معظم الحالات",
-        "cta": "سجّل إيجاري",
-        "whatsappMessage": "مرحباً، أحتاج مساعدة في تسجيل إيجاري."
-      },
-      "medicalInsurance": {
-        "title": "التأمين الطبي وتأمين الختم",
-        "shortCopy": "التأمين الصحي المطلوب لتأشيرة الإمارات وتأمين الختم, نرتبه بسرعة.",
-        "description": "معالجة تأشيرة الإقامة في الإمارات تتطلب تأميناً صحياً سارياً. نرتب تأمين الختم الأساسي وخطط التأمين الطبي الشامل لك ولعائلتك.",
-        "includes": [
-          "تأمين ختم أساسي (متطلب معالجة التأشيرة)",
-          "خطط تأمين صحي فردية معتمدة من هيئة الصحة بدبي",
-          "باقات تأمين صحي عائلية",
-          "تأمين صحي جماعي للشركات"
-        ],
-        "price": "من 600 درهماً/سنوياً",
-        "cta": "احصل على تأميني",
-        "whatsappMessage": "مرحباً، أحتاج مساعدة في تأمين التأشيرة أو التأمين الطبي في الإمارات."
+        "price": "Per transaction or monthly retainer",
+        "cta": "Request PRO Support",
+        "whatsappMessage": "Hi, I need corporate and PRO services for my UAE travel business."
       }
     }
   },
   "about": {
     "hero": {
-      "title": "بُنينا لمن يجعلون دبي وطناً.",
-      "subtitle": "تأسست ايه اند اتش للسياحة بهدف واحد, جعل السفر والحياة في الإمارات أكثر سلاسة وسرعة وملاءمة لكل من يعتبر دبي وطنه."
+      "title": "About RDA Commercial Broker LLC",
+      "subtitle": "We connect global travel ambition with UAE execution."
     },
     "mission": {
-      "title": "مهمتنا",
-      "text": "تقديم حلول سفر وتأشيرات موثوقة ومريحة وتركز على العميل، من خلال مساعدة الأفراد والعائلات والشركات على تحقيق تجارب سفر سلسة وخالية من التوتر عبر خدمة احترافية وإرشاد موثوق ودعم شخصي."
+      "title": "Our Mission",
+      "text": "To be the most trusted commercial broker for travel, tourism, and visa businesses entering and growing in the UAE."
     },
     "vision": {
-      "title": "رؤيتنا",
-      "text": "أن نصبح شريك سفر وسياحة موثوقاً ورائداً في دبي، معروفين بالتميز والموثوقية ورضا العملاء، مع ربط الناس بفرص عالمية وتجارب سفر لا تُنسى."
+      "title": "Our Vision",
+      "text": "A UAE travel market where every serious international operator has access to verified partners, clear structures, and honest guidance."
     },
     "story": {
-      "title": "قصتنا",
-      "p1": "بدأنا في المدينة العالمية, من أكثر مجتمعات دبي تنوعاً وحيوية, لأن الحاجة كانت الأكبر هناك. آلاف العائلات والعمال ورواد الأعمال يتنقلون في بلد جديد ونظام جديد وحياة جديدة.",
-      "p2": "بُنيت ايه اند اتش لخدمة هؤلاء الناس. ليس بإجراءات معقدة أو تكاليف خفية, بل بخدمة صادقة وسريعة ومحترفة باللغات التي يتحدثها مجتمعنا.",
-      "p3": "اليوم، نتولى كل شيء من تذاكر الطيران إلى تأشيرات العمل، من سفاري الصحراء إلى تأسيس الأعمال. أكثر من 2500 عميل ائتمنوا علينا في أهم رحلاتهم ومستنداتهم. نأخذ هذه الثقة على محمل الجد."
+      "title": "Our Story",
+      "p1": "Dubai is one of the world's most connected travel hubs. It is also one of the most structured. Foreign businesses arrive with strong products and global client bases, but without the local licenses, partners, and commercial relationships that make the UAE market work.",
+      "p2": "RDA Commercial Broker LLC was built for that gap. We are not a travel agency selling tickets. We are not a visa counter processing applications. We are the commercial layer in between: the introductions, the structure, the strategy, and the support that turns international intent into UAE reality."
     },
-    "team": {
-      "title": "تعرف على فريقنا",
-      "subtitle": "الأشخاص وراء كل تذكرة وتأشيرة ومستند نتولاه لكم.",
-      "members": {
-        "rezaul": {
-          "name": "Rezaul Karim",
-          "role": "مستشار سفر"
-        },
-        "cherry": {
-          "name": "Cherry Win",
-          "role": "مستشار سفر"
-        },
-        "angelika": {
-          "name": "Angelika Fernandez",
-          "role": "مديرة وسائل التواصل الاجتماعي"
-        },
-        "saiful": {
-          "name": "Saiful Islam",
-          "role": "مدير تسويق"
-        }
-      }
-    },
-    "gallery": {
-      "title": "مكتبنا وعملنا",
-      "subtitle": "لمحة من ايه اند اتش للسياحة في المدينة العالمية، دبي.",
-      "imageAlt": "صورة مكتب ايه اند اتش {n}"
-    },
-    "values": {
-      "title": "قيمنا",
-      "honesty": {
-        "title": "الصدق أولاً",
-        "desc": "نخبرك بالضبط ما المطلوب وما التكلفة وكم المدة. بلا مفاجآت."
-      },
-      "community": {
-        "title": "متجذرون في المجتمع",
-        "desc": "مقرنا في المدينة العالمية ونفخر بذلك. نخدم تنوع مجتمع الوافدين في دبي بالكامل."
-      },
-      "excellence": {
-        "title": "التميز في التنفيذ",
-        "desc": "كل تأشيرة وكل تذكرة وكل مستند تُعامل كأنها لنا. لا نختصر الإجراءات."
-      },
-      "accessible": {
-        "title": "متاحون دائماً",
-        "desc": "راسلنا على واتساب في أي وقت. نرد بسرعة، لأن مواعيدك النهائية حقيقية ووقتك مهم."
-      }
-    },
-    "partners": {
-      "title": "شركاء موثوقون"
+    "model": {
+      "title": "The Brokerage Model",
+      "body": "We introduce. We advise. We facilitate. The businesses you meet through us are the ones who execute the work. That clarity keeps every relationship honest and every deal commercially sound."
     }
   },
   "contact": {
     "hero": {
-      "title": "نحن على بعد رسالة واحدة.",
-      "subtitle": "زرنا في المدينة العالمية، اتصل بنا، راسلنا بالبريد، أو أرسل واتساب. سنرد عليك بسرعة."
+      "title": "Book a Discovery Call",
+      "subtitle": "Tell us about your business, your market, and what you are trying to build in the UAE. We respond within one business day."
     },
-    "hours": "مفتوحون 7 أيام في الأسبوع | السبت–الخميس: 9 ص–9 م | الجمعة: 2 م–9 م",
+    "hours": "Sun–Thu: 9am–6pm | Sat: 10am–4pm",
     "formIntro": {
-      "title": "أخبرنا بما تحتاجه.",
-      "body": "املأ النموذج أدناه وسيتواصل فريقنا معك خلال ساعات قليلة, أو راسلنا مباشرة على واتساب لرد أسرع."
+      "title": "Start the Conversation",
+      "body": "Share a few details below and our team will be in touch to schedule your discovery call. All enquiries are treated confidentially."
     },
+    "confidentialNote": "Sharing your plans does not commit you to any service or partnership.",
     "form": {
-      "name": "اسمك الكامل",
-      "phone": "رقم الهاتف (مع رمز الدولة)",
-      "email": "البريد الإلكتروني",
-      "service": "الخدمة المطلوبة",
-      "message": "رسالتك",
-      "selectService": "اختر خدمة",
-      "services": {
-        "airTicketing": "تذاكر الطيران",
-        "hotelBooking": "حجز الفنادق",
-        "tourPackage": "باقة سياحية",
-        "employmentVisa": "تأشيرة العمل",
-        "touristVisa": "التأشيرة السياحية",
-        "umrahPackage": "باقة العمرة",
-        "desertSafari": "سفاري الصحراء",
-        "documentTyping": "طباعة المستندات",
-        "businessSetup": "تأسيس الأعمال",
-        "amerServices": "خدمات عامر",
-        "other": "أخرى"
+      "name": "Full Name",
+      "country": "Country",
+      "businessType": "Business Type",
+      "message": "Your Message",
+      "selectBusinessType": "Select your business type",
+      "businessTypes": {
+        "travelAgency": "Travel Agency",
+        "tourOperator": "Tour Operator",
+        "visaProvider": "Visa Provider",
+        "investor": "Investor",
+        "other": "Other"
       }
     },
     "info": {
-      "title": "زرنا",
+      "title": "Reach Us",
       "addressAr": "إنجلترا كلاستر، المدينة العالمية، دبي، الإمارات العربية المتحدة"
+    }
+  },
+  "privacy": {
+    "hero": {
+      "title": "Privacy Policy",
+      "subtitle": "How we collect, use, and protect your information."
+    },
+    "sections": {
+      "intro": {
+        "title": "Overview",
+        "body": "RDA Commercial Broker LLC respects your privacy. This policy explains what information we collect when you use our website or contact us, and how we use it."
+      },
+      "collect": {
+        "title": "Information We Collect",
+        "body": "When you submit our contact form, we collect your name, country, business type, and message. We may also collect standard technical data such as browser type and pages visited through standard analytics tools."
+      },
+      "use": {
+        "title": "How We Use Your Information",
+        "body": "We use your information solely to respond to enquiries, schedule discovery calls, and improve our services. We do not sell your data to third parties."
+      },
+      "contact": {
+        "title": "Contact",
+        "body": "For privacy-related questions, email us at contact@rdacommercial.com or reach us via WhatsApp."
+      }
     }
   }
 }

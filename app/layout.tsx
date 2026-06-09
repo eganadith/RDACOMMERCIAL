@@ -1,17 +1,22 @@
 import { LOGO } from "@/lib/constants";
 import type { Metadata } from "next";
-import { Lato } from "next/font/google";
+import { Inter, Sora } from "next/font/google";
 import "@/styles/globals.css";
 
-const lato = Lato({
+const inter = Inter({
   subsets: ["latin"],
-  weight: ["400", "700"],
-  variable: "--font-lato",
+  variable: "--font-inter",
+  display: "swap",
+});
+
+const sora = Sora({
+  subsets: ["latin"],
+  variable: "--font-sora",
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ahtraveltourism.com"),
+  metadataBase: new URL("https://rdacommercial.com"),
   icons: {
     icon: [{ url: LOGO.onLight.src, type: "image/png" }],
     apple: LOGO.onLight.src,
@@ -25,7 +30,7 @@ export default function RootLayout({
 }>) {
   return (
     <html suppressHydrationWarning>
-      <body className={`${lato.variable} font-sans antialiased`}>
+      <body className={`${inter.variable} ${sora.variable} font-sans antialiased`}>
         {children}
       </body>
     </html>

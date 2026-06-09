@@ -1,6 +1,4 @@
-import { AdminPageHero } from "@/components/sections/AdminPageHero";
-import { ServiceCarousel } from "@/components/sections/ServiceCarousel";
-import { adminServices } from "@/lib/services/admin";
+import { PrivacyContent } from "@/components/sections/PrivacyContent";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
@@ -8,7 +6,7 @@ type Props = { params: Promise<{ locale: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "metadata.admin" });
+  const t = await getTranslations({ locale, namespace: "metadata.privacy" });
   return {
     title: t("title"),
     description: t("description"),
@@ -16,14 +14,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-export default async function AdminServicesPage({ params }: Props) {
+export default async function PrivacyPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
-
-  return (
-    <>
-      <AdminPageHero />
-      <ServiceCarousel namespace="admin" services={adminServices} />
-    </>
-  );
+  return <PrivacyContent />;
 }

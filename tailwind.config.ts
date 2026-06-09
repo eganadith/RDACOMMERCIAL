@@ -10,17 +10,17 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        navy: "#0D1B2A",
-        gold: "#F4A822",
-        "warm-white": "#FAFAF8",
+        navy: "#0B1120",
+        gold: "#FF6B00",
+        "warm-white": "#F7F4EF",
         charcoal: "#1C1C1E",
         whatsapp: "#25D366",
         background: "var(--background)",
         foreground: "var(--foreground)",
       },
       fontFamily: {
-        sans: ["var(--font-lato)", "system-ui", "sans-serif"],
-        lato: ["var(--font-lato)", "system-ui", "sans-serif"],
+        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
+        heading: ["var(--font-sora)", "system-ui", "sans-serif"],
       },
       animation: {
         "pulse-ring": "pulse-ring 3s ease-out infinite",

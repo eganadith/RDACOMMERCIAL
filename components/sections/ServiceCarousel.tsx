@@ -52,15 +52,19 @@ export function ServiceCarousel({ namespace, services }: Props) {
   };
 
   const eyebrow =
-    namespace === "tourism" ? tCarousel("tourismEyebrow") : tCarousel("adminEyebrow");
+    namespace === "tourism"
+      ? tCarousel("tourismEyebrow")
+      : namespace === "admin"
+        ? tCarousel("adminEyebrow")
+        : tCarousel("commercialEyebrow");
 
   return (
-    <section className="section-padding bg-[#f5f5f7]">
+    <section className="section-padding bg-warm-white">
       <div className="mx-auto max-w-7xl px-4 md:px-8">
         <RevealOnScroll>
           <div className="mb-10 max-w-3xl md:mb-12">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">{eyebrow}</p>
-            <h2 className="mt-3 font-lato text-3xl font-semibold tracking-tight text-navy md:text-4xl lg:text-5xl">
+            <h2 className="mt-3 font-heading text-3xl font-semibold tracking-tight text-navy md:text-4xl lg:text-5xl">
               {t("servicesTitle")}
             </h2>
             <p className="mt-4 text-lg text-charcoal/60 md:text-xl">{tCarousel("subtitle")}</p>
@@ -98,7 +102,7 @@ export function ServiceCarousel({ namespace, services }: Props) {
                         <p className="text-[11px] font-medium uppercase tracking-widest text-charcoal/45">
                           {eyebrow}
                         </p>
-                        <h3 className="mt-4 font-lato text-2xl font-semibold leading-snug text-navy md:text-[1.65rem]">
+                        <h3 className="mt-4 font-heading text-2xl font-semibold leading-snug text-navy md:text-[1.65rem]">
                           {title}
                         </h3>
                         <p className="mt-3 line-clamp-3 flex-1 text-sm leading-relaxed text-charcoal/55 md:text-[15px]">
@@ -126,7 +130,7 @@ export function ServiceCarousel({ namespace, services }: Props) {
             })}
           </div>
 
-          <div className="pointer-events-none absolute inset-y-0 right-0 hidden w-24 bg-gradient-to-l from-[#f5f5f7] to-transparent md:block" />
+          <div className="pointer-events-none absolute inset-y-0 right-0 hidden w-24 bg-gradient-to-l from-warm-white to-transparent md:block" />
 
           <div className="mt-6 flex justify-end gap-2 md:absolute md:-right-2 md:top-1/2 md:mt-0 md:-translate-y-1/2">
             <button

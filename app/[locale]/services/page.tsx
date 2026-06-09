@@ -1,6 +1,6 @@
+import { CommercialPageHero } from "@/components/sections/CommercialPageHero";
 import { ServiceCarousel } from "@/components/sections/ServiceCarousel";
-import { TourismPageHero } from "@/components/sections/TourismPageHero";
-import { tourismServices } from "@/lib/services/tourism";
+import { commercialServices } from "@/lib/services/commercial";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
@@ -8,7 +8,7 @@ type Props = { params: Promise<{ locale: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "metadata.tourism" });
+  const t = await getTranslations({ locale, namespace: "metadata.services" });
   return {
     title: t("title"),
     description: t("description"),
@@ -16,14 +16,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-export default async function TourismPage({ params }: Props) {
+export default async function ServicesPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
 
   return (
     <>
-      <TourismPageHero />
-      <ServiceCarousel namespace="tourism" services={tourismServices} />
+      <CommercialPageHero />
+      <ServiceCarousel namespace="commercial" services={commercialServices} />
     </>
   );
 }

@@ -1,11 +1,10 @@
+import { AudienceGrid } from "@/components/sections/AudienceGrid";
+import { CommercialHero } from "@/components/sections/CommercialHero";
+import { CommercialServicesGrid } from "@/components/sections/CommercialServicesGrid";
 import { CTABanner } from "@/components/sections/CTABanner";
-import { LogoStrap } from "@/components/sections/LogoStrap";
-import { FeaturedServicesGrid } from "@/components/sections/FeaturedServicesGrid";
-import { Hero } from "@/components/sections/Hero";
-import { ServiceOverviewCards } from "@/components/sections/ServiceOverviewCards";
-import { TestimonialsCarousel } from "@/components/sections/TestimonialsCarousel";
-import { TrustBar } from "@/components/sections/TrustBar";
-import { WhyChooseSection } from "@/components/sections/WhyChooseSection";
+import { LegalNote } from "@/components/sections/LegalNote";
+import { ProcessSteps } from "@/components/sections/ProcessSteps";
+import { WhatWeDoStrip } from "@/components/sections/WhatWeDoStrip";
 import { getLocalBusinessSchema } from "@/lib/structured-data";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -39,13 +38,12 @@ export default async function HomePage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-      <Hero />
-      <TrustBar />
-      <ServiceOverviewCards />
-      <WhyChooseSection />
-      <FeaturedServicesGrid />
-      <TestimonialsCarousel />
-      <LogoStrap />
+      <CommercialHero />
+      <WhatWeDoStrip />
+      <CommercialServicesGrid />
+      <AudienceGrid />
+      <ProcessSteps />
+      <LegalNote />
       <CTABanner />
     </>
   );

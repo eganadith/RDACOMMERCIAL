@@ -30,7 +30,7 @@ export function SectionHeading({
       ) : null}
       <h2
         className={cn(
-          "font-lato font-semibold text-navy",
+          "font-heading font-semibold text-navy",
           eyebrow ? "mt-3" : "",
           align === "center" ? "text-4xl md:text-5xl" : "text-3xl md:text-4xl",
           titleClassName

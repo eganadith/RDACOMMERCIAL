@@ -17,8 +17,8 @@ export function ContactContent() {
   return (
     <>
       <PageHero
-        image={imagePaths.contactHero}
-        imageAlt="A&H Travel office"
+        image={imagePaths.aboutHero}
+        imageAlt="RDA Commercial Broker office"
         title={t("hero.title")}
         subtitle={t("hero.subtitle")}
       />
@@ -59,7 +59,10 @@ export function ContactContent() {
 
             <RevealOnScroll delay={0.1} className="lg:col-span-5">
               <div className="rounded-2xl border border-charcoal/5 bg-white p-6 shadow-sm md:p-8 lg:sticky lg:top-28">
-                <h2 className="font-lato text-xl font-semibold text-navy">{t("info.title")}</h2>
+                <h2 className="font-heading text-xl font-semibold text-navy">{t("info.title")}</h2>
+                <p className="mt-4 rounded-xl bg-gold/5 px-4 py-3 text-sm text-charcoal/80">
+                  {t("confidentialNote")}
+                </p>
                 <ul className="mt-6 space-y-5">
                   <li className="flex items-start gap-4 rounded-xl bg-warm-white p-4">
                     <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-gold" />
@@ -102,7 +105,7 @@ export function ContactContent() {
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="A&H Travel location"
+                  title="RDA Commercial Broker location"
                 />
               </div>
             </RevealOnScroll>

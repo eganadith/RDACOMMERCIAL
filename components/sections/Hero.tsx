@@ -57,7 +57,6 @@ export function Hero() {
         className="absolute inset-0 z-[1] h-full w-full object-cover"
         poster={imagePaths.hero}
       >
-        <source src={heroVideo.webm} type="video/webm" />
         <source src={heroVideo.mp4} type="video/mp4" />
       </video>
       <div className="absolute inset-0 z-[2] bg-gradient-to-t from-navy/75 via-navy/30 to-transparent" />

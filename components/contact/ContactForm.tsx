@@ -10,17 +10,11 @@ import { useFormState, useFormStatus } from "react-dom";
 
 const initialState: ContactFormState = {};
 
-const serviceKeys = [
-  "airTicketing",
-  "hotelBooking",
-  "tourPackage",
-  "employmentVisa",
-  "touristVisa",
-  "umrahPackage",
-  "desertSafari",
-  "documentTyping",
-  "businessSetup",
-  "amerServices",
+const businessTypeKeys = [
+  "travelAgency",
+  "tourOperator",
+  "visaProvider",
+  "investor",
   "other",
 ] as const;
 
@@ -54,41 +48,31 @@ export function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="phone" className="mb-1.5 block text-sm font-medium text-navy">
-          {t("phone")}
+        <label htmlFor="country" className="mb-1.5 block text-sm font-medium text-navy">
+          {t("country")}
         </label>
-        <Input id="phone" name="phone" type="tel" required minLength={8} />
-        {state.fieldErrors?.phone && (
-          <p className="mt-1 text-sm text-red-600">{state.fieldErrors.phone[0]}</p>
+        <Input id="country" name="country" required minLength={2} />
+        {state.fieldErrors?.country && (
+          <p className="mt-1 text-sm text-red-600">{state.fieldErrors.country[0]}</p>
         )}
       </div>
 
       <div>
-        <label htmlFor="email" className="mb-1.5 block text-sm font-medium text-navy">
-          {t("email")}
+        <label htmlFor="businessType" className="mb-1.5 block text-sm font-medium text-navy">
+          {t("businessType")}
         </label>
-        <Input id="email" name="email" type="email" required />
-        {state.fieldErrors?.email && (
-          <p className="mt-1 text-sm text-red-600">{state.fieldErrors.email[0]}</p>
-        )}
-      </div>
-
-      <div>
-        <label htmlFor="service" className="mb-1.5 block text-sm font-medium text-navy">
-          {t("service")}
-        </label>
-        <Select id="service" name="service" required defaultValue="">
+        <Select id="businessType" name="businessType" required defaultValue="">
           <option value="" disabled>
-            {t("selectService")}
+            {t("selectBusinessType")}
           </option>
-          {serviceKeys.map((key) => (
+          {businessTypeKeys.map((key) => (
             <option key={key} value={key}>
-              {t(`services.${key}`)}
+              {t(`businessTypes.${key}`)}
             </option>
           ))}
         </Select>
-        {state.fieldErrors?.service && (
-          <p className="mt-1 text-sm text-red-600">{state.fieldErrors.service[0]}</p>
+        {state.fieldErrors?.businessType && (
+          <p className="mt-1 text-sm text-red-600">{state.fieldErrors.businessType[0]}</p>
         )}
       </div>
 
