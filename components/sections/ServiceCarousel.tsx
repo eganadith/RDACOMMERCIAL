@@ -51,12 +51,7 @@ export function ServiceCarousel({ namespace, services }: Props) {
     setTimeout(updateScrollState, 350);
   };
 
-  const eyebrow =
-    namespace === "tourism"
-      ? tCarousel("tourismEyebrow")
-      : namespace === "admin"
-        ? tCarousel("adminEyebrow")
-        : tCarousel("commercialEyebrow");
+  const eyebrow = tCarousel("commercialEyebrow");
 
   return (
     <section className="section-padding bg-warm-white">

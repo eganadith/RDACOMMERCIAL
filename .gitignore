@@ -17,6 +17,11 @@
 # misc
 .DS_Store
 *.pem
+*.ai
+
+# generated at build
+public/sitemap*.xml
+public/robots.txt
 
 # debug
 npm-debug.log*

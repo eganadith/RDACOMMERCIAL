@@ -1,41 +1,33 @@
-# A&H Travel and Tourism LLC
+# RDA Commercial Brokers LLC
 
-Premium travel, tourism, and admin services website for Dubai, UAE.
+Commercial brokerage website for Dubai, UAE.
 
 ## Stack
 
 - Next.js 14 (App Router)
-- Tailwind CSS + Framer Motion (Lato typeface)
+- Tailwind CSS + Framer Motion
 - next-intl (EN, AR, BN, TL)
 - Resend (contact form)
-- AWS Amplify (deployment)
+- Vercel (hosting)
 
-## Getting started
+## Local development
 
 ```bash
 npm install
-cp .env.example .env.local
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) — redirects to `/en`.
+Open [http://localhost:3000](http://localhost:3000).
 
-## Environment variables
+## Vercel environment variables
 
 | Variable | Description |
 |----------|-------------|
-| `RESEND_API_KEY` | Resend API key for contact form |
+| `RESEND_API_KEY` | Resend API key for the contact form |
 | `RESEND_FROM_EMAIL` | Verified sender address |
 | `CONTACT_TO_EMAIL` | Recipient for enquiries |
-| `NEXT_PUBLIC_WHATSAPP_NUMBER` | WhatsApp number (default: 971529615154) |
+| `SITE_URL` | Production URL (e.g. `https://rdacommercial.com`) |
 | `NEXT_PUBLIC_GA_ID` | Optional Google Analytics ID |
-| Hero video | `public/videos/intro.webm` (desktop) + `intro.mp4` (mobile/Safari) |
-
-## Assets
-
-- Brand logos: `public/images/Logo/logo.png` (dark backgrounds), `logo2.png` (light backgrounds)
-- Favicon: `app/icon.png`, `app/apple-icon.png`, and `app/favicon.ico` — synced from `logo2.png`
-- Replace SVG placeholders in `public/images/` with WebP photos (see `public/images/README.md` for AI prompts)
 
 ## Build
 
@@ -43,17 +35,3 @@ Open [http://localhost:3000](http://localhost:3000) — redirects to `/en`.
 npm run build
 npm start
 ```
-
-## Routes
-
-- `/en`, `/ar`, `/bn`, `/tl` — Home
-- `/[locale]/tourism` — Tourism services
-- `/[locale]/admin-services` — Visa & admin services
-- `/[locale]/about` — About
-- `/[locale]/contact` — Contact form
-
-## Deploy (AWS Amplify)
-
-1. Connect repository to Amplify
-2. Set environment variables from `.env.example`
-3. Build uses `amplify.yml` automatically
