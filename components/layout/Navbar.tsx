@@ -68,10 +68,10 @@ export function Navbar() {
           )}
         >
           <Link href="/" className="relative z-50 flex shrink-0 items-center gap-2" onClick={closeMenus}>
-            <Logo height={44} priority background={lightNav ? "light" : "dark"} />
+            <Logo height={52} priority background={lightNav ? "light" : "dark"} />
             <span
               className={cn(
-                "hidden font-heading text-lg font-semibold sm:block",
+                "hidden font-heading text-sm font-semibold leading-tight whitespace-nowrap sm:block md:text-base lg:text-lg",
                 lightNav ? "text-navy" : "text-white"
               )}
             >

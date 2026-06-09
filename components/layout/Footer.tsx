@@ -22,7 +22,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-7xl gap-12 px-4 py-16 md:grid-cols-2 lg:grid-cols-4 md:px-8">
         <div>
           <div className="mb-4 flex items-center gap-3">
-            <Logo height={52} background="dark" />
+            <Logo height={60} background="dark" />
             <div>
               <p className="font-heading text-lg font-semibold">{COMPANY.shortName}</p>
               <p className="text-sm text-warm-white/70">{t("tagline")}</p>

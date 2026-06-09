@@ -1,6 +1,6 @@
 export const COMPANY = {
-  name: "RDA Commercial Broker LLC",
-  shortName: "RDA Commercial",
+  name: "RDA Commercial Brokers LLC",
+  shortName: "RDA Commercial Brokers LLC",
   tagline: "We Move Opportunities.",
   taglineSecondary: "UAE Travel & Tourism Market Entry",
   phone: "+971 52 961 5154",

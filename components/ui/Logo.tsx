@@ -12,7 +12,7 @@ type LogoProps = {
 
 export function Logo({
   className,
-  height = 44,
+  height = 52,
   priority = false,
   background = "dark",
 }: LogoProps) {
