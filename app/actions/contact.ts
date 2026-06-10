@@ -45,7 +45,7 @@ export async function submitContact(
 
   const apiKey = process.env.RESEND_API_KEY;
   const to = process.env.CONTACT_TO_EMAIL ?? COMPANY.email;
-  const from = process.env.RESEND_FROM_EMAIL ?? "RDA Commercial <onboarding@resend.dev>";
+  const from = process.env.RESEND_FROM_EMAIL ?? `RDA Commercial <${COMPANY.email}>`;
 
   if (!apiKey) {
     console.error("RESEND_API_KEY is not configured");

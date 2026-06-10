@@ -13,7 +13,7 @@ export function PrivacyContent() {
   return (
     <>
       <PageHero
-        image={imagePaths.aboutHero}
+        image={imagePaths.privacyHero}
         imageAlt="RDA Commercial Broker"
         title={t("hero.title")}
         subtitle={t("hero.subtitle")}

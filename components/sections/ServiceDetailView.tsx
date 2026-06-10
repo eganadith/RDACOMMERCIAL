@@ -3,6 +3,7 @@
 import { RevealOnScroll } from "@/components/motion/RevealOnScroll";
 import { EnquiryCard } from "@/components/ui/EnquiryCard";
 import { BLUR_DATA_URL, imagePaths, type ImageKey } from "@/lib/images";
+import { COMPANY } from "@/lib/constants";
 import { whatsappUrlWithMessage } from "@/lib/whatsapp";
 import { Check } from "lucide-react";
 import Image from "next/image";
@@ -114,7 +115,7 @@ export function ServiceDetailView({ namespace, service }: Props) {
               note={tCommon("replyTime")}
               ctaLabel={t(service.ctaKey)}
               ctaHref={whatsappUrlWithMessage(whatsappMsg)}
-              phone={tCommon("phone")}
+              phone={COMPANY.whatsapp}
             />
           </div>
         </RevealOnScroll>

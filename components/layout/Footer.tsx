@@ -2,7 +2,7 @@
 
 import { Link } from "@/i18n/navigation";
 import { Logo } from "@/components/ui/Logo";
-import { COMPANY, SOCIAL } from "@/lib/constants";
+import { COMPANY, COMPANY_ADDRESS, SOCIAL } from "@/lib/constants";
 import { useTranslations } from "next-intl";
 
 function WhatsAppIcon({ className }: { className?: string }) {
@@ -81,8 +81,13 @@ export function Footer() {
           </h3>
           <ul className="space-y-2 text-sm text-warm-white/80">
             <li>
-              <a href={`tel:${COMPANY.phone.replace(/\s/g, "")}`} className="hover:text-gold">
-                {COMPANY.phone}
+              <a href={`tel:${COMPANY.landlineTel}`} className="hover:text-gold">
+                {COMPANY.landline}
+              </a>
+            </li>
+            <li>
+              <a href={SOCIAL.whatsapp} target="_blank" rel="noopener noreferrer" className="hover:text-gold">
+                WhatsApp: {COMPANY.whatsapp}
               </a>
             </li>
             <li>
@@ -90,7 +95,7 @@ export function Footer() {
                 {COMPANY.email}
               </a>
             </li>
-            <li>{COMPANY.address}</li>
+            <li>{COMPANY_ADDRESS}</li>
           </ul>
           <div className="mt-6">
             <a

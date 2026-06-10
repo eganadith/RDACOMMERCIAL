@@ -2,8 +2,14 @@
 export const BLUR_DATA_URL =
   "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAIAAoDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAb/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAX/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwCdABmX/9k=";
 
+const aboutImage = (file: string) => `/images/about/${encodeURI(file)}`;
+
 export const imagePaths = {
-  aboutHero: "/images/about/gallery-02.webp",
+  aboutHero: aboutImage(
+    "metro-railway-among-among-glass-skyscrapers-in-dub-2026-01-08-06-05-14-utc.webp"
+  ),
+  contactHero: aboutImage("Make_this_image_like_she's_202606110005.webp"),
+  privacyHero: "/images/about/gallery-02.webp",
   businessMatching: "/images/tour-packages.webp",
   partnershipSetup: "/images/admin-visa.webp",
   marketEntryStrategy: "/images/business-setup-dubai.webp",

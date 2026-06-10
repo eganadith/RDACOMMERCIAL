@@ -1,6 +1,7 @@
 "use client";
 
 import { RevealOnScroll } from "@/components/motion/RevealOnScroll";
+import { TeamSection } from "@/components/sections/TeamSection";
 import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { imagePaths } from "@/lib/images";
@@ -62,6 +63,8 @@ export function AboutContent() {
           </RevealOnScroll>
         </div>
       </section>
+
+      <TeamSection />
     </>
   );
 }

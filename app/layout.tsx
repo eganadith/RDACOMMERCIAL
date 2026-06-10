@@ -18,7 +18,7 @@ const sora = Sora({
 export const metadata: Metadata = {
   metadataBase: new URL("https://rdacommercial.com"),
   icons: {
-    icon: [{ url: LOGO.onLight.src, type: "image/png" }],
+    icon: [{ url: LOGO.onLight.src, type: "image/webp" }],
     apple: LOGO.onLight.src,
   },
 };

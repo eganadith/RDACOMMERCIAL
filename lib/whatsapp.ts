@@ -1,8 +1,9 @@
-export const WHATSAPP_NUMBER =
-  process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "971529615154";
+import { COMPANY } from "@/lib/constants";
+
+export const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? COMPANY.whatsappTel;
 
 export function whatsappUrl(service: string) {
-  const text = `Hello A&H Travel, I'm interested in ${service}. Please assist.`;
+  const text = `Hello ${COMPANY.shortName}, I'm interested in ${service}. Please assist.`;
   return whatsappUrlWithMessage(text);
 }
 

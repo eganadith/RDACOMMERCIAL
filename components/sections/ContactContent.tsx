@@ -5,7 +5,7 @@ import { RevealOnScroll } from "@/components/motion/RevealOnScroll";
 import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Button } from "@/components/ui/Button";
-import { COMPANY, MAPS_EMBED_URL, SOCIAL } from "@/lib/constants";
+import { COMPANY, COMPANY_ADDRESS, MAPS_EMBED_URL, SOCIAL } from "@/lib/constants";
 import { imagePaths } from "@/lib/images";
 import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { useTranslations } from "next-intl";
@@ -17,7 +17,7 @@ export function ContactContent() {
   return (
     <>
       <PageHero
-        image={imagePaths.aboutHero}
+        image={imagePaths.contactHero}
         imageAlt="RDA Commercial Broker office"
         title={t("hero.title")}
         subtitle={t("hero.subtitle")}
@@ -66,15 +66,26 @@ export function ContactContent() {
                 <ul className="mt-6 space-y-5">
                   <li className="flex items-start gap-4 rounded-xl bg-warm-white p-4">
                     <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-gold" />
-                    <span className="text-charcoal/80">{tCommon("address")}</span>
+                    <span className="text-charcoal/80">{COMPANY_ADDRESS}</span>
                   </li>
                   <li className="flex items-center gap-4 rounded-xl bg-warm-white p-4">
                     <Phone className="h-5 w-5 shrink-0 text-gold" />
                     <a
-                      href={`tel:${COMPANY.phone.replace(/\s/g, "")}`}
+                      href={`tel:${COMPANY.landlineTel}`}
                       className="font-medium text-navy hover:text-gold"
                     >
-                      {tCommon("phone")}
+                      {COMPANY.landline}
+                    </a>
+                  </li>
+                  <li className="flex items-center gap-4 rounded-xl bg-warm-white p-4">
+                    <MessageCircle className="h-5 w-5 shrink-0 text-gold" />
+                    <a
+                      href={SOCIAL.whatsapp}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-medium text-navy hover:text-gold"
+                    >
+                      WhatsApp: {COMPANY.whatsapp}
                     </a>
                   </li>
                   <li className="flex items-center gap-4 rounded-xl bg-warm-white p-4">
@@ -83,7 +94,7 @@ export function ContactContent() {
                       href={`mailto:${COMPANY.email}`}
                       className="font-medium text-navy hover:text-gold"
                     >
-                      {tCommon("email")}
+                      {COMPANY.email}
                     </a>
                   </li>
                   <li className="flex items-start gap-4 rounded-xl bg-warm-white p-4">
@@ -92,7 +103,7 @@ export function ContactContent() {
                   </li>
                 </ul>
                 <p className="mt-6 rounded-xl bg-gold/5 px-4 py-3 text-base text-navy" dir="rtl">
-                  {t("info.addressAr")}
+                  {COMPANY.addressAr} · ص.ب {COMPANY.poBox}
                 </p>
               </div>
 

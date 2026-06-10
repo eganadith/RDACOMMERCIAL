@@ -85,9 +85,10 @@
     "sending": "Sending...",
     "success": "Thank you! We will contact you shortly.",
     "error": "Something went wrong. Please try again or WhatsApp us.",
-    "phone": "+971 52 961 5154",
-    "email": "contact@rdacommercial.com",
-    "address": "England Cluster, International City, Dubai, UAE",
+    "phone": "(04) 565 5882",
+    "whatsapp": "+971 56 776 5095",
+    "email": "info@rdacommercial.com",
+    "address": "682 Al Bahar Building, Al Khabeesi, Deira, Dubai, United Arab Emirates · P.O. Box 11372",
     "openWhatsApp": "Open WhatsApp Now",
     "preferChat": "Prefer to chat directly?",
     "replyTime": "We typically reply within one business day."
@@ -355,6 +356,56 @@
     "model": {
       "title": "The Brokerage Model",
       "body": "We introduce. We advise. We facilitate. The businesses you meet through us are the ones who execute the work. That clarity keeps every relationship honest and every deal commercially sound."
+    },
+    "team": {
+      "title": "Meet Our Team",
+      "subtitle": "The people behind every introduction, partnership, and market entry we facilitate for you.",
+      "members": {
+        "roshell": {
+          "name": "Roshell",
+          "role": "Director"
+        },
+        "ama": {
+          "name": "Ama",
+          "role": "HR Manager"
+        },
+        "shanika": {
+          "name": "Shanika",
+          "role": "HR Assistant"
+        },
+        "hashini": {
+          "name": "Hashini",
+          "role": "Sales Person"
+        },
+        "prashan": {
+          "name": "Prashan",
+          "role": "Sales Person"
+        },
+        "lochana": {
+          "name": "Lochana",
+          "role": "Sales Executive"
+        },
+        "mahesh": {
+          "name": "Mahesh",
+          "role": "Sales Executive"
+        },
+        "vishwa": {
+          "name": "Vishwa",
+          "role": "Tele Sales"
+        },
+        "sanduni": {
+          "name": "Sanduni",
+          "role": "Telecommunication Assistant"
+        },
+        "ajith": {
+          "name": "Ajith",
+          "role": "Social Media Executive"
+        },
+        "sachintha": {
+          "name": "Sachintha",
+          "role": "Social Media Designer"
+        }
+      }
     }
   },
   "contact": {
@@ -384,7 +435,7 @@
     },
     "info": {
       "title": "Reach Us",
-      "addressAr": "إنجلترا كلاستر، المدينة العالمية، دبي، الإمارات العربية المتحدة"
+      "addressAr": "682 مبنى البحر، الخبيسي، ديرة، دبي، الإمارات العربية المتحدة"
     }
   },
   "privacy": {
@@ -407,7 +458,7 @@
       },
       "contact": {
         "title": "Contact",
-        "body": "For privacy-related questions, email us at contact@rdacommercial.com or reach us via WhatsApp."
+        "body": "For privacy-related questions, email us at info@rdacommercial.com or reach us via WhatsApp."
       }
     }
   }
